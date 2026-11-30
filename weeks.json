@@ -1,7 +1,7 @@
 {
  "schema_version": "1.3",
  "app_version": "1.3",
- "updated": "2026-11-23T06:05:58-05:00",
+ "updated": "2026-11-30T06:10:40-05:00",
  "disclaimer": "A score is an evidence-based judgment, not a verdict. It is an estimate from the evidence found, never proof of intent.",
  "scale": {
   "min": 1,
@@ -63,7 +63,7 @@
    "description": "Who gains if you believe this, and is that party the source?"
   }
  ],
- "method_note": "Every sourced psyop found in a week is scored and listed under that week; a story with no sourced, openable evidence is not scored. The score applies to the claim named in 'scored claim', not to the outlet's reporting of it: where the Outlet column shows a fact-checker or news outlet, the claim being scored is often the viral post, video or official statement it examined. Honest note on skew: the scores in this data run high. 218 of 268 psyops (81%) score 5 to 9, the mean is 6.4, and 7 is the most common score (78). Many of the high scores belong to viral fakes and AI-generated items that fact-checkers had already debunked, and the scan favored stories with a checkable claim, so this is a selected sample, not a base rate for the news. The skew was noted and no score was altered. Ten psyops carry a confidence label of 'Medium-High' as recorded by the scan. Weeks that are in progress or not yet scanned stay in this file and are not shown.",
+ "method_note": "Every sourced psyop found in a week is scored and listed under that week; a story with no sourced, openable evidence is not scored. The score applies to the claim named in 'scored claim', not to the outlet's reporting of it: where the Outlet column shows a fact-checker or news outlet, the claim being scored is often the viral post, video or official statement it examined. Honest note on skew: the scores in this data run high. 228 of 278 psyops (82%) score 5 to 9, the mean is 6.5, and 7 is the most common score (81). Many of the high scores belong to viral fakes and AI-generated items that fact-checkers had already debunked, and the scan favored stories with a checkable claim, so this is a selected sample, not a base rate for the news. The skew was noted and no score was altered. 12 psyops carry a confidence label of 'Medium-High' as recorded by the scan. Weeks that are in progress or not yet scanned stay in this file and are not shown.",
  "weeks": [
   {
    "year": 2025,
@@ -28583,10 +28583,1213 @@
    "week": 48,
    "week_start": "2026-11-23",
    "week_end": "2026-11-29",
+   "status": "scanned",
+   "psyops": [
+    {
+     "id": "2026-48-1",
+     "status": "scored",
+     "headline": "Fact Check: German Outlet NiUS Did NOT Report 113 Infant Deaths In Lower Saxony -- Research Group Links Fake Video To Russian Campaign",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-german-outlet-nius-did-not-report-about-113-infant-deaths-in-lower-saxony-post-matches-russian-disinfo-techniques.html",
+     "published": "2026-11-25",
+     "scored_claim": "An 11/25 X post by @ColoursOfWorld1 with a video bearing the 'NiUS Live' logo read: '113 infant deaths in Lower Saxony. Delivery rooms at 13°C. Care homes at 11°C. Gas storage: Rehden at 22.6%, Wolfersberg at 0%. Merz says: \"We're growing again.\" The cost of this \"growth\" is paid in lives.'",
+     "selection_reason": "A fabricated news video carrying a real German outlet's branding, which a disinformation research group attributed to the Russia-linked Storm-1516 campaign on the same day.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The only source is the video itself, which borrows the 'NiUS Live' logo. Lead Stories found nothing matching it on nius.de or NiUS's X account."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Google News and Yahoo News searches for '113 Säuglingstode in Niedersachsen' returned no relevant results (Lead Stories). No official or news report of the deaths was found."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The on-screen headline asks 'Who is to blame for the deaths of babies in maternity wards?' and the caption ties the deaths directly to Chancellor Merz's growth claim."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The post gives no source for the death count and presents a fabricated video as NiUS reporting."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Dead infants and freezing delivery rooms are the core hook, set against an energy-crisis theme."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "disputed",
+       "note": "The Gnida Project posted on 11/25 that 'the latest Storm-1516 disinformation campaign is targeting Germany' with this hospital-heating narrative. That attribution comes from one research group and was not independently confirmed in what I opened. The archived post shows about 1,300 views at capture."
+      },
+      "incentive": {
+       "score": 2,
+       "label": "disputed",
+       "note": "If the Storm-1516 attribution holds, a Russia-linked operation benefits from German anger over gas supply and the Merz government. Inference from a third-party attribution."
+      }
+     },
+     "target_audience": {
+      "text": "German voters worried about winter energy costs, and critics of the Merz government. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, the archived X post and the archived Gnida Project post were opened. NiUS had not replied to Lead Stories at publication; the attribution to Storm-1516 rests on one research group."
+     },
+     "mechanism": "Impostor branding: a fabricated video used the 'NiUS Live' logo of a real German outlet to report 113 infant deaths that no outlet or official reported; a research group attributed it to the Russia-linked Storm-1516 campaign (documented by Lead Stories).",
+     "summary": "An X post shared a video branded as NiUS reporting 113 infant deaths in cold Lower Saxony maternity wards because of low gas storage. NiUS published no such story, and no news report of the deaths was found. A research group attributed the video to the Russia-linked Storm-1516 campaign. The score applies to the fake video post.",
+     "counter_argument": "The post had low recorded reach at capture, and the Storm-1516 attribution was not independently confirmed. Concern about gas storage in Germany is a real policy debate; the fabrication is the death count and the borrowed NiUS branding.",
+     "hindsight_note": "After the window, as of 11/30/2026: I found no report of the claimed 113 infant deaths and no NiUS story matching the video.",
+     "gaps": [
+      "The NiUS website and X searches were not repeated by me; they are reported by Lead Stories.",
+      "The Storm-1516 attribution is from the Gnida Project alone; no government or platform attribution was opened."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: German Outlet NiUS Did NOT Report 113 Infant Deaths In Lower Saxony -- Research Group Links Fake Video To Russian Campaign",
+       "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-german-outlet-nius-did-not-report-about-113-infant-deaths-in-lower-saxony-post-matches-russian-disinfo-techniques.html",
+       "published": "2026-11-25T13:14:00-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "X (@ColoursOfWorld1), Wayback Machine copy",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Colours of The world (@ColoursOfWorld1) on X",
+       "url": "https://web.archive.org/web/20261125170318/https://x.com/ColoursOfWorld1/status/2125498691188662394",
+       "published": "2026-11-25T07:55:52Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "X (@gnidaproject), Wayback Machine copy",
+       "type": "Disinformation research group post (archived)",
+       "role": "primary",
+       "title": "gnida project (@gnidaproject) on X",
+       "url": "https://web.archive.org/web/20261125172702/https://x.com/gnidaproject/status/2125548431468835260",
+       "published": "2026-11-25T11:13:31Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 13,
+     "score": 9
+    },
+    {
+     "id": "2026-48-2",
+     "status": "scored",
+     "headline": "Fact Check: Frontières DID Not Publish Interview With 5 Illegal Migrants Accusing Raphaël Glucksmann Allies of Ordering Riots -- Fake Website",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-raphael-glucksmann-five-illegal-immigrants-frontieres-inerview.html",
+     "published": "2026-11-25",
+     "scored_claim": "An 11/25 article on frontieresmedia.net headlined 'Raphaël Glucksmann a recruté des migrants en situation irrégulière pour perturber l'ordre public : interview exclusive' said five undocumented migrants claimed recruiters linked to presidential candidate Raphaël Glucksmann's circle promised them passage to Paris in exchange for taking part in riots.",
+     "selection_reason": "A fake 'exclusive' on a look-alike domain of a real French outlet, aimed at a presidential candidate and spread on X with a video.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The only sources are five unnamed migrants on a site that imitates Frontières. The real site is frontieresmedia.fr; the fake is frontieresmedia.net (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "A search of the real Frontières site returned no such article (Lead Stories). No other outlet reported the claim in what I opened."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "It is styled as an 'interview exclusive' and names a Place Publique representative as the organizer."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Posts sharing it do not say the domain is not the real Frontières. WHOIS data shows frontieresmedia.net was registered on 11/19/2026, a week before publication."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Migrants paid to riot and provoke police is an outrage and fear hook."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Several X accounts posted the link and a video, for example @GarbageHuman24 on 11/26 (Lead Stories). No coordinated network was documented."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Opponents of Glucksmann benefit. Who built the site was not established."
+      }
+     },
+     "target_audience": {
+      "text": "French voters, especially those concerned about immigration and unrest, ahead of the presidential race; and English-language readers on X. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories and the archived WHOIS record were opened. The fake article's Wayback copy returned HTTP 500 to the box and was not opened directly; its text is quoted from Lead Stories."
+     },
+     "mechanism": "Impostor website: a domain imitating the French outlet Frontières (frontieresmedia.net, registered 11/19/2026) published an unsourced 'exclusive' accusing a presidential candidate's allies of paying migrants to riot; the real outlet carried no such story (documented by Lead Stories and WHOIS).",
+     "summary": "A look-alike of the French site Frontières, registered on 11/19, published a supposed interview in which migrants accused Glucksmann's allies of paying them to riot. The real Frontières published no such piece. The score applies to the fake article and posts sharing it.",
+     "counter_argument": "No campaign or state actor was identified behind the domain, and reach was not measured. The score rests on the impostor domain and the unsourced accusation, not on any attribution.",
+     "hindsight_note": "After the window, as of 11/30/2026: I found no Frontières or other outlet report confirming the interview.",
+     "gaps": [
+      "The fake article (Wayback copy) returned HTTP 500 to the box and was not opened directly.",
+      "The X posts sharing the article were not opened directly.",
+      "Frontières had not replied to Lead Stories at publication."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Frontières DID Not Publish Interview With 5 Illegal Migrants Accusing Raphaël Glucksmann Allies of Ordering Riots -- Fake Website",
+       "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-raphael-glucksmann-five-illegal-immigrants-frontieres-inerview.html",
+       "published": "2026-11-26T08:57:52-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Whois.com, Wayback Machine copy",
+       "type": "Domain registration record (archived)",
+       "role": "primary",
+       "title": "Whois frontieresmedia.net",
+       "url": "https://web.archive.org/web/20261126154433/https://www.whois.com/whois/frontieresmedia.net",
+       "published": "2026-11-26",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-48-3",
+     "status": "scored",
+     "headline": "Fact Check: Russia Did NOT Confirm Vladimir Putin Is Dead As Of Nov. 25, 2026 -- He Appeared Publicly Next Day",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-putin-is-not-dead-as-of-nov-25-2026.html",
+     "published": "2026-11-25",
+     "scored_claim": "An 11/25 X post by @Iran_Mil read: '🚨 BREAKING: Confirmed By Russia Vladimir Putin is official Dea... View more', with a video showing a single image and music.",
+     "selection_reason": "A false death announcement with about 5.2 million views at capture, using a fake 'View more' truncation to imply 'officially dead.'",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "No source is given beyond 'Confirmed By Russia.' The video shows one image with music and does not support the claim (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "The Kremlin, the Russian government and the Russian embassy in the U.S. announced no death, and Putin appeared at the AI Journey conference in Moscow on 11/26 (Kremlin transcript, Lead Stories)."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "'BREAKING' and 'Confirmed By Russia' frame a fabrication as official, and the plain-text 'View more' imitates a truncated post so the reader completes the word 'Dead.'"
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "The post leaves the claim unfinished and gives no date or source. The same 'View more' trick was used by a self-labeled parody account on 11/2 (Lead Stories)."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Shock value rather than fear or outrage."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The archived post shows about 5.2 million views at capture. No coordinated network was documented."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The account's gain appears to be engagement; no other motive was established."
+      }
+     },
+     "target_audience": {
+      "text": "X users following war and Iran-Russia news, for engagement. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, the archived X post and the archived Kremlin transcript of Putin's 11/26 meeting with young AI talents were opened."
+     },
+     "mechanism": null,
+     "summary": "An X account posted that Russia had confirmed Putin was 'officially dead,' using a fake truncation. The Kremlin published Putin's remarks at public events the next day. The score applies to the post.",
+     "counter_argument": "Many readers may recognize recurring Putin-death rumors, and replies under the post called it false. The post never completes the word, so it can be called bait rather than a full claim.",
+     "hindsight_note": "After the window, as of 11/30/2026: I found no report of Putin's death in the outlets opened for this scan.",
+     "gaps": [
+      "The 11/2 parody-account post was not opened directly.",
+      "The live Kremlin page returned HTTP 500 to the box; the Wayback copy was opened instead."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Russia Did NOT Confirm Vladimir Putin Is Dead As Of Nov. 25, 2026 -- He Appeared Publicly Next Day",
+       "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-putin-is-not-dead-as-of-nov-25-2026.html",
+       "published": "2026-11-27T13:22:27-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "X (@Iran_Mil), Wayback Machine copy",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Iran Mil Updates (@Iran_Mil) on X",
+       "url": "https://web.archive.org/web/20261127190649/https://x.com/Iran_Mil/status/2125634827940659680",
+       "published": "2026-11-25T16:56:50Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Kremlin (Wayback Machine copy)",
+       "type": "Official transcript (archived)",
+       "role": "primary",
+       "title": "Meeting with young AI talents",
+       "url": "https://web.archive.org/web/20261127115444/http://en.kremlin.ru/events/president/news/81359",
+       "published": "2026-11-26",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-48-4",
+     "status": "scored",
+     "headline": "Fact Check: Map Does NOT Show Projected Lead Fallout from Iowa Army Ammunition Plant Explosion -- Snowfall Accumulation Prediction",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-map-does-not-show-projected-lead-fallout-from-iowa-army-ammunition-plant-explosion-snowfall-accumulation-prediction.html",
+     "published": "2026-11-24",
+     "scored_claim": "An 11/24 X post by @a_dose_of_wx read: 'BREAKING: NEW lead fallout map from North American Military model (NAM) as they move forward with plans to detonate 5 tons of unstable explosives at an Iowa ammunition plant.'",
+     "selection_reason": "A weather map passed off as a toxic-fallout forecast on the eve of the Army's lead azide detonation, with about 323,500 views at capture.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The map is a College of DuPage NEXLAB WOOF-NAM snowfall-accumulation forecast, not a lead model (Lead Stories, X Community Note)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "The Army's own advisory published two deposition maps on 11/24 that do not match the posted map (Army advisory, Lead Stories)."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "'BREAKING' and 'North American Military model' recast NOAA's North American Mesoscale weather model as a military product."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "The map's 'snowfall accumulation' label is visible, but the post omits it and does not mention the Army's published deposition maps."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Toxic lead 'fallout' over Iowa is a fear hook during an evacuation."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The archived post shows about 323,500 views at capture; X added a Community Note. No coordinated network was documented."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Engagement during a high-anxiety event; no other motive was established."
+      }
+     },
+     "target_audience": {
+      "text": "Iowans and others following the Middletown detonation, and readers distrustful of federal handling of it. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, the archived X post (with its Community Note), the archived Army advisory and Iowa Public Radio were opened."
+     },
+     "mechanism": "Misattributed map: a College of DuPage snowfall-accumulation forecast was posted as a 'lead fallout map' from a 'North American Military model'; the Army's published deposition maps differ (documented by Lead Stories, the X Community Note and the Army advisory).",
+     "summary": "An X post presented a snowfall forecast map as a 'lead fallout map' from a 'North American Military model' before the 11/25 detonation of nearly five tons of lead azide at the Iowa Army Ammunition Plant. The map is a weather-model snowfall product, and the Army published different deposition maps. The score applies to the post, not to the real detonation or the real health concerns.",
+     "counter_argument": "The detonation was real, the Army did model lead deposition, and residents downwind were told to stay indoors, so concern was reasonable. The fault is the mislabeled map, not the worry.",
+     "hindsight_note": "After the window, as of 11/30/2026: Iowa Public Radio reported the detonation on 11/25 and quoted FEMA's administrator citing a '0.0 detection level of lead in the atmosphere' from preliminary evidence.",
+     "gaps": [
+      "The live army.mil page returned HTTP 403 to the box; the Wayback copy was opened instead.",
+      "The College of DuPage model page and the AP map were not opened."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Map Does NOT Show Projected Lead Fallout from Iowa Army Ammunition Plant Explosion -- Snowfall Accumulation Prediction",
+       "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-map-does-not-show-projected-lead-fallout-from-iowa-army-ammunition-plant-explosion-snowfall-accumulation-prediction.html",
+       "published": "2026-11-24T16:46:43-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "X (@a_dose_of_wx), Wayback Machine copy",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "maybe: k*rk (@a_dose_of_wx) on X",
+       "url": "https://web.archive.org/web/20261124214535/https://x.com/a_dose_of_wx/status/2125243331521515594?s=46",
+       "published": "2026-11-24T15:01:10Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "U.S. Army (Wayback Machine copy)",
+       "type": "Official advisory (archived)",
+       "role": "primary",
+       "title": "Public Safety Advisory: Controlled, Mitigated Detonation of Unstable Lead Azide at Iowa Army Ammunition Plant",
+       "url": "https://web.archive.org/web/20261124183120/https://www.army.mil/article/297039",
+       "published": "2026-11-24T10:06:56-05:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Iowa Public Radio",
+       "type": "US public radio",
+       "role": "in_window",
+       "title": "The Army has carried out the detonation of lead azide in Middletown",
+       "url": "https://www.iowapublicradio.org/ipr-news/2026-11-24/reynolds-iowa-lead-azide-detonation-army-ammunitions-plant-ernst-grassley-middletown",
+       "published": "2026-11-24T10:59:11Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-48-5",
+     "status": "scored",
+     "headline": "Hoax message spreads across US warning of KKK attacks against Black women",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/hoax-kkk-attacks-black-women/",
+     "published": "2026-11-24",
+     "scored_claim": "A copypasta shared on Facebook after the 2026 midterms read: 'I just received this from a friend who works in the Sheriff's office!! Be on Alert... Last night, a deputy told a family that local White Supremacists/ KKK members originating out of Lexington, NC, are planning to attack from now until the Inauguration. They are plotting against Blacks, especially black women...'",
+     "selection_reason": "A recycled 2024 hoax warning, re-posted after the midterms by users in several states with no location or sheriff's office named. Snopes rated it False.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The only source is a 'friend who works in the Sheriff's office' and an unnamed deputy, with no office or place named (Snopes)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Snopes found no truth in it. The 2024 version named the Gwinnett County, Georgia, sheriff's office, which said it had received no information about such a threat."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "'This is not a hoax or a rumor!' and 'They're taking their country back!' press urgency, though the text is a personal warning, not a news report."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "It is near-identical to a 2024 copypasta and is presented as new; it refers to 'the Inauguration' although there is no inauguration after a midterm."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Fear of racial attacks on Black women is the whole message."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "The same text was shared by users who appeared to live in Alabama, Virginia, Georgia and Michigan (Snopes), the copypasta pattern of identical wording across accounts."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "In 2024 the Gwinnett County Sheriff's Office suggested such messages aim to instill fear and keep people from voting. No originator was identified for the 2026 version."
+      }
+     },
+     "target_audience": {
+      "text": "Black Americans, especially Black women, after the midterms. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Snopes' 2026 check and its 2024 check of the earlier version were opened. The individual Facebook shares and the archived copies (perma.cc returned HTTP 403) were not opened."
+     },
+     "mechanism": "Recycled chain-message hoax: a 2024 copypasta citing an unnamed sheriff's deputy was re-shared word for word across several states as a new warning, with no named office or place (documented by Snopes).",
+     "summary": "A chain message claiming a sheriff's deputy warned of KKK attacks on Black women 'until the Inauguration' spread after the 2026 midterms. It is a reworded 2024 hoax that a Georgia sheriff's office addressed then. The score applies to the copypasta.",
+     "counter_argument": "People who forward it are often trying to protect friends, and racist threats do occur. The problem is the unverifiable, recycled source presented as a fresh official warning.",
+     "hindsight_note": "After the window, as of 11/30/2026: I found no law-enforcement warning matching the message.",
+     "gaps": [
+      "The Facebook shares were not opened; the archived copy on perma.cc returned HTTP 403 to the box.",
+      "The dates of individual shares are not given by Snopes beyond 'after the 2026 midterm elections'; the item is filed by the fact-check date of 11/24."
+     ],
+     "sources": [
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Hoax message spreads across US warning of KKK attacks against Black women",
+       "url": "https://www.snopes.com/fact-check/hoax-kkk-attacks-black-women/",
+       "published": "2026-11-24T03:00:13Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "before_window",
+       "title": "Hoax Message Warns Black Voters in Georgia of Threat of Attacks by White Supremacists",
+       "url": "https://www.snopes.com/fact-check/voting-georgia-white-supremacist-attacks/",
+       "published": "2024-11-04T12:43:17Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-48-6",
+     "status": "scored",
+     "headline": "Fact Check: Mamdani Was NOT Caught On CBS Hot Mic Vowing To Stop Macy's Parade -- Claim Came From 'Comedian' Page",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-mayor-mamdani-was-not-caught-on-hot-mic-claim-he-vowed-to-stop-thanksgiving-parade-came-from-comedy-page.html",
+     "published": "2026-11-26",
+     "scored_claim": "An 11/26 Facebook post by @TrumpNews.baby (Jonathan Gregory) read: 'NEW YORK MAYOR MAMDANI CAUGHT ON HOT MIC VOWING TO STOP THANKSGIVING CELEBRATIONS INCLUDING MACYS PARADE AS WHITE PRIVILEGE AGAINST HIS COMMUNIST AGENDA.'",
+     "selection_reason": "A fake hot-mic quote attached to the real weather postponement of the 100th Macy's parade, from the same comedian-labeled account behind earlier scored fakes.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "No recording is offered; the post is the only source, from a Facebook page whose category is 'Comedian' (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "The CBS video of the 11/25 press conference has no hot-mic moment, and Mamdani closed by saying officials were 'excited to deliver exactly that parade on Saturday' (Lead Stories). Google News and Yahoo News searches found no reports."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "It is styled as a datelined news report ('New York, NY - November 26, 2026') with an all-caps headline."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "It omits that the parade was postponed because of weather, the first postponement in its history, and drops the comedian label."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "'White privilege' and 'communist agenda' are outrage hooks around a holiday."
+      },
+      "amplification": {
+       "score": 0,
+       "label": "documented",
+       "note": "No spread beyond the originating page was documented."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Engagement for the page; no other motive was established."
+      }
+     },
+     "target_audience": {
+      "text": "Conservative Facebook users hostile to Mayor Mamdani. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories was opened. The Wayback copy of the Facebook post opened (HTTP 200) but showed no post text to the box; the CBS video was not opened."
+     },
+     "mechanism": "Fake news bulletin: a comedian-labeled page posted a datelined 'hot mic' quote that no recording supports, attached to a real weather postponement (documented by Lead Stories against the press-conference video).",
+     "summary": "A comedian-labeled Facebook page posted a fake news item saying Mayor Mamdani was caught on a hot mic vowing to stop the Macy's parade as 'white privilege.' The parade was postponed by weather, and the press-conference video has no such moment. The score applies to the post.",
+     "counter_argument": "The page is labeled 'Comedian' and lists an April 1 birth date, so it can be read as satire. The post itself carries no satire label and is styled as news.",
+     "hindsight_note": "After the window, as of 11/30/2026: the parade was rescheduled for Saturday 11/28; I found no recording matching the claimed hot-mic remark.",
+     "gaps": [
+      "The Facebook post's Wayback copy did not render the post text for the box; its wording is quoted from Lead Stories.",
+      "The CBS press-conference video was not opened."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Mamdani Was NOT Caught On CBS Hot Mic Vowing To Stop Macy's Parade -- Claim Came From 'Comedian' Page",
+       "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-mayor-mamdani-was-not-caught-on-hot-mic-claim-he-vowed-to-stop-thanksgiving-parade-came-from-comedy-page.html",
+       "published": "2026-11-27T12:24:12-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-48-7",
+     "status": "scored",
+     "headline": "Fact Check: Document Did NOT Claim WiFi Signal Definitely Came From Martin Township Election Equipment -- Author Later Confirmed It Was TV Dongle",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-wifi-signal-martin-township-michigan-renkchip-tabulator.html",
+     "published": "2026-11-23",
+     "scored_claim": "An 11/23 X post by Patrick Byrne read: 'PROOF: On November 3, 2026 a Michigan town's election equipment contained a secret (illegal) WiFi device communicating with Shenzhen, China (three weeks ago).'",
+     "selection_reason": "A viral election-security claim stated as 'PROOF' from a document that did not claim proof; the document's author traced the signal to a TV adapter two days later.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The only basis is an 'Evidence Brief' prepared for Mike Lindell's Election Crime Bureau, which listed three possible sources for the signal without endorsing one (Lead Stories, archived PDF)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Patrick Colbeck, the brief's author, posted on 11/25 that the hotspot 'has now been definitively traced to a TV's HDMI adapter--not the tabulator.' WiGLE data show the same signal near the building in June 2024 (Lead Stories)."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "'PROOF,' 'secret (illegal)' and 'communicating with Shenzhen, China' go beyond the brief, which recorded only a manufacturer prefix registered to a Shenzhen company."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The post omits the brief's alternative explanations and that Renkchip sells wireless HDMI dongles."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Foreign interference in elections is a fear hook, but the post is short and technical."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The archived post shows about 321,700 views at capture. The brief was hosted by The Gateway Pundit. No coordinated network was documented."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "documented",
+       "note": "The brief was prepared on behalf of Mike Lindell's Election Crime Bureau, which campaigns on voting-machine fraud claims."
+      }
+     },
+     "target_audience": {
+      "text": "Voters who distrust voting machines and post-midterm results. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, the archived Byrne post, the archived Colbeck update and the archived Evidence Brief PDF were opened."
+     },
+     "mechanism": "Overstated evidence: a brief that listed three possible sources for a WiFi signal was posted as 'PROOF' of a secret device in election equipment communicating with China; the brief's author traced the signal to a TV HDMI adapter (documented by Lead Stories and the author's own post).",
+     "summary": "Patrick Byrne posted as 'PROOF' that a Michigan town's election equipment contained a secret WiFi device talking to China. The underlying brief only asked for an investigation, and its author later traced the signal to a TV's HDMI adapter. The score applies to Byrne's post.",
+     "counter_argument": "Byrne later amended the claim in the same thread, saying he did not know where the device was communicating, and Colbeck says separate questions about tabulator specifications remain open. The score is for the 'PROOF' post as first published.",
+     "hindsight_note": "After the window, as of 11/30/2026: I found no official finding that any Michigan tabulator contained a WiFi radio.",
+     "gaps": [
+      "The Martin Township clerk had not replied to Lead Stories at publication.",
+      "WiGLE data and the Amazon store page were not opened by me."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Document Did NOT Claim WiFi Signal Definitely Came From Martin Township Election Equipment -- Author Later Confirmed It Was TV Dongle",
+       "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-wifi-signal-martin-township-michigan-renkchip-tabulator.html",
+       "published": "2026-11-25T14:25:29-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "X (@PatrickByrne), Wayback Machine copy",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Patrick Byrne (@PatrickByrne) on X",
+       "url": "https://web.archive.org/web/20261125184708/https://x.com/PatrickByrne/status/2124939374794264902",
+       "published": "2026-11-23T18:53:21Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "X (@pjcolbeck), Wayback Machine copy",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Patrick Colbeck✝️ (@pjcolbeck) on X",
+       "url": "https://web.archive.org/web/20261125193401/https://x.com/pjcolbeck/status/2125613142184996929",
+       "published": "2026-11-25T15:30:39Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "The Gateway Pundit (Wayback Machine copy)",
+       "type": "Hosted PDF document (archived)",
+       "role": "primary",
+       "title": "Evidence Brief — Martin Township Early Voting Wi-Fi Detection",
+       "url": "https://web.archive.org/web/20261125190442/https://www.thegatewaypundit.com/wp-content/uploads/2026/11/evidence-brief-martin-township-wi-fi-hotspot.pdf",
+       "published": "2026-11-11",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-48-8",
+     "status": "scored",
+     "headline": "Fact Check: Pinal, Yavapai And Gila Counties DO Show Ballots Cast In Arizona's 2026 Governor's Race -- Official Canvass Confirms",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-pinal-yavapai-and-gila-counties-do-show-ballots-cast-in-arizonas-2026-governors-race.html",
+     "published": "2026-11-24",
+     "scored_claim": "An 11/24 X post by @_Patriot1776Q_ read: '🚨 NEW: Arizona's official results don't add up. Three counties show ZERO ballots cast for Governor. But the same official file counts 304,487 votes in those counties. Pinal. Yavapai. Gila. Zero ballots. 304,487 votes. How?'",
+     "selection_reason": "A misreading of the newly signed Arizona canvass, posted the day after certification as evidence the results 'don't add up.'",
+     "factors": {
+      "sourcing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The post cites 'the same official file' but misreads it; it offers no screenshot of a zero entry (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "The canvass signed 11/23 shows total ballots cast of 21,130 in Gila, 161,571 in Pinal and 121,818 in Yavapai, and governor's-race votes in all three (Lead Stories)."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "'Don't add up' and 'How?' frame a misreading as an unexplained anomaly."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "It omits the canvass's ballots-cast figures for those counties; its 304,487 figure is close to the 304,519 total ballots cast there."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Suspicion rather than fear or outrage."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The archived post shows about 66,700 views at capture. No coordinated network was documented."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Serves a narrative of a rigged midterm; the account's motive was not established."
+      }
+     },
+     "target_audience": {
+      "text": "Voters primed to doubt the 2026 midterm results in Arizona. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium-High",
+      "reason": "Lead Stories and the archived X post were opened. The live canvass PDF returned HTTP 403 to the box; the Wayback copy opened but its text could not be extracted, so the county figures are from Lead Stories."
+     },
+     "mechanism": null,
+     "summary": "An X post claimed three Arizona counties showed zero ballots cast for governor in the official results. The signed canvass shows ballots and governor's-race votes in all three. The score applies to the post.",
+     "counter_argument": "The canvass is a long tabular file and a column could be misread in good faith. The post still framed the misreading as a fraud-style anomaly without checking the totals.",
+     "hindsight_note": "After the window, as of 11/30/2026: I found no correction to the Arizona canvass for those counties.",
+     "gaps": [
+      "The live canvass PDF returned HTTP 403; the Wayback copy opened but its text was not machine-readable, so county figures come from Lead Stories.",
+      "The Arizona Secretary of State and county offices had not replied to Lead Stories at publication."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Pinal, Yavapai And Gila Counties DO Show Ballots Cast In Arizona's 2026 Governor's Race -- Official Canvass Confirms",
+       "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-pinal-yavapai-and-gila-counties-do-show-ballots-cast-in-arizonas-2026-governors-race.html",
+       "published": "2026-11-25T14:17:51-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "X (@_Patriot1776Q_), Wayback Machine copy",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Patriot on X",
+       "url": "https://web.archive.org/web/20261125200244/https://x.com/_Patriot1776Q_/status/2125118974048571469",
+       "published": "2026-11-24",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Arizona Secretary of State (Wayback Machine copy)",
+       "type": "Official canvass (archived PDF)",
+       "role": "primary",
+       "title": "2026 General Election Canvass (signed)",
+       "url": "https://web.archive.org/web/20261125200659/https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf",
+       "published": "2026-11-23",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-48-9",
+     "status": "scored",
+     "headline": "Did Iran use Musk’s Starlink in attacks against US forces?",
+     "outlet": "The Washington Post report, as relayed by Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+     "published": "2026-11-28",
+     "scored_claim": "The Washington Post reported on 11/28, citing people familiar with the matter who spoke anonymously, that Iran used SpaceX's Starlink service in military operations against U.S. forces and that a classified CENTCOM report to Defense Secretary Pete Hegseth described the Iranian military's use of Starlink (as relayed by Al Jazeera and RT).",
+     "selection_reason": "A major anonymous-source national-security report that SpaceX called 'patently false' and the Pentagon said it had no record of, amplified the same day by Russian state media.",
+     "factors": {
+      "sourcing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The report rests on anonymous people familiar with the matter and a classified report that was not published. Al Jazeera's explainer and RT say four people; Al Jazeera's AFP/Reuters story says two sources familiar with internal company discussions."
+      },
+      "verifiability": {
+       "score": 1,
+       "label": "disputed",
+       "note": "SpaceX said 'we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces,' and a Pentagon spokesperson posted that the Department 'has no record of any Central Command report.' Al Jazeera could not independently verify the report. Trump said it was 'possible.'"
+      },
+      "framing": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The Post's own text was not opened. The relays lead with Musk being 'enraged' or 'furious,' a personality frame on a security story."
+      },
+      "omission": {
+       "score": 0,
+       "label": "documented",
+       "note": "Per the relays, the Post included the Pentagon's 'not aware' response and that CENTCOM declined to comment."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "The report is tied to the 3/1 drone strike in Kuwait that killed six U.S. soldiers."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "RT ran the report within hours under 'Iran used Musk's Starlink to attack US forces – WaPo.' No coordinated wording across outlets was shown."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The anonymous sources' motives are unknown; SpaceX and the Pentagon are interested parties in denying it."
+      }
+     },
+     "target_audience": {
+      "text": "U.S. policy and defense readers, and critics or defenders of Musk and SpaceX. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "Al Jazeera (explainer and AFP/Reuters story), RT and SpaceX's X post were opened. The Washington Post article itself was not opened, so its wording and source count rely on relays that differ (two vs four sources)."
+     },
+     "mechanism": null,
+     "summary": "The Post reported that Iran used Starlink against U.S. forces and that a classified CENTCOM report said so. SpaceX called it false and demanded a retraction, and the Pentagon said it had no record of the report. The score applies to the Post's anonymous-source claim as relayed; it is disputed, not shown false.",
+     "counter_argument": "The Post named multiple sources and reported the denials, and Iran's foreign ministry spokesperson on 11/30 called captured Starlink terminals 'lawful spoils,' which some read as support for the report. The low score reflects that it is disputed rather than fabricated.",
+     "hindsight_note": "After the window, as of 11/30/2026: Al Jazeera's updated explainer reports Iranian Foreign Ministry spokesperson Esmaeil Baghaei saying the terminals had 'turned into a form of lawful spoils' and that 'it is up to the party that seized the spoils to decide how to use them.' No CENTCOM document was published.",
+     "gaps": [
+      "The Washington Post article was not opened (no openable URL found by the box); its claims are taken from Al Jazeera and RT.",
+      "Relays disagree on the number of anonymous sources (two vs four).",
+      "The Pentagon spokesperson's post was read only as quoted inside SpaceX's X post."
+     ],
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "type": "Non-US broadcaster",
+       "role": "in_window",
+       "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+       "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+       "published": "2026-11-29T12:05:31Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Al Jazeera (AFP and Reuters)",
+       "type": "Non-US broadcaster with wire",
+       "role": "in_window",
+       "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+       "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+       "published": "2026-11-29T21:14:23Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "RT",
+       "type": "Russian state-funded outlet",
+       "role": "in_window",
+       "title": "Iran used Musk’s Starlink to attack US forces – Washington Post",
+       "url": "https://www.rt.com/news/649460-iran-starlink-attack-us-forces/",
+       "published": "2026-11-29T00:57:29Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "SpaceX (X)",
+       "type": "Company statement",
+       "role": "primary",
+       "title": "SpaceX (@SpaceX) on X",
+       "url": "https://x.com/SpaceX/status/2127083559101853960",
+       "published": "2026-11-29T16:53:34Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 6,
+     "score": 5
+    },
+    {
+     "id": "2026-48-10",
+     "status": "scored",
+     "headline": "Iranian military spokesman rejects Kuwait attack claims",
+     "outlet": "Mehr News Agency",
+     "url": "https://en.mehrnews.com/news/249720/Iranian-military-spokesman-rejects-Kuwait-attack-claims",
+     "published": "2026-11-26",
+     "scored_claim": "Iran's Armed Forces spokesman Abolfazl Shekarchi said 'No military or offensive operation has been carried out by the Armed Forces of the Islamic Republic of Iran in the region' and that 'these accusations are a cover for the continuation of mischief,' citing 'false flags' by Israel and U.S. forces; Foreign Minister Araghchi 'categorically rejected' any Iranian role and called the incident 'a precooked recipe for war' (Mehr, Al Jazeera, BBC).",
+     "selection_reason": "An official denial and false-flag counter-accusation after a strike that killed two Italian Rheinmetall technicians and that Kuwait and Italy blamed on Iranian drones.",
+     "factors": {
+      "sourcing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The denial is an official statement with no evidence offered; Iran proposed a joint investigation (Mehr, Al Jazeera)."
+      },
+      "verifiability": {
+       "score": 1,
+       "label": "disputed",
+       "note": "Kuwait's defence ministry described 'heinous Iranian aggression,' and Italy's foreign minister was quoted as saying investigations showed the drone was made in Iran (BBC). No independent public evidence on the drones' origin was found in what I opened."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "'False flags,' 'cover for the continuation of mischief' and 'precooked recipe for war' recast the attack as a U.S.-Israeli plot."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The statements omit that Kuwait said it repelled Iranian drone attacks on an air base about a week earlier (BBC), and Mehr's own 11/18 headline read 'Iran army attacks US Patriot, launch sites in Kuwait.'"
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "War-escalation framing, but not graphic."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The foreign minister, the armed-forces spokesman and state TV carried the same denial within a day (Mehr, Al Jazeera)."
+      },
+      "incentive": {
+       "score": 2,
+       "label": "documented",
+       "note": "Iran is the accused party and the source of the denial."
+      }
+     },
+     "target_audience": {
+      "text": "Gulf and European governments, especially Italy and Kuwait, and domestic Iranian audiences. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium-High",
+      "reason": "Mehr (two reports), Al Jazeera and BBC were opened. Kuwait's and Italy's statements were read as quoted by BBC and Al Jazeera; Mehr's 11/18 article returned HTTP 503 and only its headline on Mehr's search page was seen."
+     },
+     "mechanism": null,
+     "summary": "After a 11/26 strike in Kuwait killed two Italian technicians, Kuwait and Italy blamed Iranian drones. Iran's foreign minister and armed-forces spokesman denied any role and called the accusation a false flag. The score applies to the Iranian denial and false-flag claim, not to the deaths, which are confirmed.",
+     "counter_argument": "Kuwait and Italy are also interested parties and published no wreckage analysis in what I opened. Iran offered a joint investigation. The score reflects the unsupported false-flag counter-claim and the omission of Iran's recent attacks on Kuwait.",
+     "hindsight_note": "After the window, as of 11/30/2026: I found no published joint investigation or independent finding on the drones' origin.",
+     "gaps": [
+      "Kuwait's defence ministry and Italy's foreign ministry statements were not opened directly.",
+      "Mehr's 11/18 article on Iranian attacks in Kuwait returned HTTP 503; only its headline on Mehr's search results was seen.",
+      "Araghchi's X post was read as quoted by Al Jazeera and BBC."
+     ],
+     "sources": [
+      {
+       "outlet": "Mehr News Agency",
+       "type": "Iranian state-affiliated outlet (official statement)",
+       "role": "in_window",
+       "title": "Iranian military spokesman rejects Kuwait attack claims",
+       "url": "https://en.mehrnews.com/news/249720/Iranian-military-spokesman-rejects-Kuwait-attack-claims",
+       "published": "2026-11-27T06:27:29Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Mehr News Agency",
+       "type": "Iranian state-affiliated outlet (official statement)",
+       "role": "in_window",
+       "title": "Araghchi rejects any Iran link to attack in Kuwait",
+       "url": "https://en.mehrnews.com/news/249719/Araghchi-rejects-any-Iran-link-to-attack-in-Kuwait",
+       "published": "2026-11-27T05:53:51Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "Al Jazeera",
+       "type": "Non-US broadcaster",
+       "role": "in_window",
+       "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
+       "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait",
+       "published": "2026-11-26T16:32:31Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      },
+      {
+       "outlet": "BBC News",
+       "type": "Non-US public broadcaster",
+       "role": "in_window",
+       "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+       "url": "https://www.bbc.com/news/articles/c39w9y5dx4k5o",
+       "published": "2026-11-26T15:36:08Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-11-30",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-11-30."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    }
+   ],
+   "gaps": [
+    "Screening used the Wikipedia 'Portal:Current events' daily pages for 11/23-11/29, plus opened pages from Lead Stories, Snopes, PolitiFact, FactCheck.org, Al Jazeera, BBC News, NBC News, CBS News, Anadolu Agency, Iowa Public Radio, Mehr News, Tasnim, RT and TASS, and Wayback Machine copies of X posts and official pages. Stories without an openable, in-window source were not scored (see screened_not_scored).",
+    "The week's sample leans toward viral fakes already checked by fact-checkers (post-midterm election claims, impostor news sites, a fake death report), plus one anonymous-source mainstream report and one official Iranian denial, as noted in the method note.",
+    "AP pages returned HTTP 403 and Reuters pages HTTP 401 to the box, so no AP or Reuters story was opened directly; wire copy was read through Al Jazeera (AFP and Reuters). The Washington Post's Starlink article was not opened; it is scored as relayed by Al Jazeera and RT.",
+    "Several primary pages were blocked live and read through the Wayback Machine instead (army.mil HTTP 403, en.kremlin.ru HTTP 500, X posts). The Wayback copy of the fake Frontières article returned HTTP 500, the Arizona canvass PDF opened only as an image without extractable text, and Mehr's 11/18 Kuwait article returned HTTP 503.",
+    "Two Lead Stories checks dated in this week cover posts dated 11/21 and 11/22 (week 47); they were listed in screened_not_scored rather than scored here.",
+    "Sourced items beyond SKILL.md's cap of about 10 per run were listed in screened_not_scored rather than scored.",
+    "Hindsight notes cover only what I found by 11/30/2026; later outcomes were not fully researched."
+   ],
+   "screened_not_scored": [
+    {
+     "headline": "Fact Check: COMEDIAN Posted Hundreds Of Thousands Of 2020 Ballots In Georgia Were Counted Twice -- NO Actual News Reports",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-georgia-hundreds-of-thousands-double-counted-ballots.html",
+     "reason": "Opened, dated 11/26, but the originating post is dated 11/22 (week 47). Same comedian-labeled originator as the scored Mamdani item; not scored to avoid filing a week-47 post here."
+    },
+    {
+     "headline": "Fact Check: Texas Primaries Did NOT Show Voter ID Numbers, Ballots Vanishing and Reappearing As Proof of Fraud",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-texas-primaries-did-not-show-voter-id-numbers-ballots-vanishing-and-reappearing-as-proof-of-fraud.html",
+     "reason": "Opened, dated 11/24, but the post checked is dated 11/21 (week 47). Not scored here."
+    },
+    {
+     "headline": "Fact Check: FAKE UK 'Notice Of Compulsory Military Service' Orders Recruits To Play Call Of Duty And Watch Saving Private Ryan In Preparation -- Made With OpenAI",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-fake-uk-notice-of-compulsory-military-service-orders-recruits-to-play-call-of-duty-and-watch-saving-private-ryan-in-preparation-ai.html",
+     "reason": "Opened, dated 11/27. AI-made joke notice the MoD called fake. Sourced, but not scored under SKILL.md's cap of about 10; low apparent manipulative intent."
+    },
+    {
+     "headline": "Alleged footage of children locked in cages isn't from Epstein files",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/video-children-cages-epstein-files/",
+     "reason": "Opened, dated 11/25, rated Miscaptioned (2025 horror-channel video). Sourced, but not scored under the cap."
+    },
+    {
+     "headline": "Did Army detonate lead azide stockpile in crucial area for US food supply? Here's context",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/army-lead-azide-food-supply/",
+     "reason": "Opened, dated 11/25, rated True with context (a real 2012 USDA map). Not a false claim; overlaps the scored Iowa map item."
+    },
+    {
+     "headline": "Fact Check: Donald Trump DID Post Meme Of Jensen Huang Holding Red Bra, Like His Failed Butler Assassination Photo",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/11/fact-check-donald-trump-did-post-meme-jensen-huang-holding-red-bra-like-failed-butler-aassination-photoattention-required-cloudflare-1.html",
+     "reason": "Opened, dated 11/23. The post was authentic (Snopes also rated True). A real presidential meme, not a false claim; not scored."
+    },
+    {
+     "headline": "Claim Mamdani will pay NYC residents to house people released from Rikers Island omits key context",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/mamdani-nyc-rikers-island/",
+     "reason": "Opened, dated 11/27, rated Mostly False. Sourced, but not scored under the cap."
+    },
+    {
+     "headline": "Was Mamdani furious about 'Jesus Is Coming' billboard in Times Square?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/mamdani-jesus-billboard-times-square/",
+     "reason": "Opened, dated 11/24, rated False. Sourced, but not scored under the cap; lower reach than the scored items."
+    },
+    {
+     "headline": "Is Islam the fastest-growing religion in the US? We checked the data",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/islam-us-growth/",
+     "reason": "Opened, dated 11/26, rated False. A long-running statistical claim, not a week-specific story; not scored."
+    },
+    {
+     "headline": "Did Mamdani administration close migrant shelter where ICE sought names of residents?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/mamdani-migrant-shelter-ice/",
+     "reason": "Opened, dated 11/27, rated True. Not a false or manipulative claim."
+    },
+    {
+     "headline": "Did Trump not renew Biden-era funding for air traffic control upgrades?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/trump-biden-air-traffic-control/",
+     "reason": "Opened, dated 11/28, rated Mixture. Not scored under the cap."
+    },
+    {
+     "headline": "Trump Officials Overstate Role in Drug-Death Decline",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/",
+     "reason": "Opened, dated 11/25. Spin on a real CDC trend; sourced, but not scored under the cap."
+    },
+    {
+     "headline": "Blaming DeSantis vetoes for FL floods leaves out key facts",
+     "outlet": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2026/nov/23/angie-nixon/florida-flooding-el-nino-desantis-angie-nixon/",
+     "reason": "Opened, dated 11/23, but the claim checked was made on 11/18 (week 47). Not scored here."
+    },
+    {
+     "headline": "Zelensky walks back claim about Libya attack after rebuke from Italy",
+     "outlet": "RT",
+     "url": "https://www.rt.com/news/649441-zelensky-libya-attack-rebuke-rome/",
+     "reason": "Opened, dated 11/27. Zelensky's claim that Ukraine never attacks without coordinating with partners was contradicted by Italy and walked back. Only RT was opened; the BBC interview and Zelensky's X post were not, so not scored."
+    },
+    {
+     "headline": "Russia accuses Ukraine of drone attack on fleeing civilians (VIDEOS)",
+     "outlet": "RT",
+     "url": "https://www.rt.com/russia/649461-ukrainian-drones-hit-civilians/",
+     "reason": "Opened, dated 11/29. A Russian official's claim with drone footage; Ukraine had not commented and no independent source was opened. Not scored."
+    },
+    {
+     "headline": "Violating Tanker Strikes Sea Mine in Strait of Hormuz",
+     "outlet": "Tasnim News Agency",
+     "url": "https://www.tasnimnews.ir/en/news/2026/11/29/3760642/violating-tanker-strikes-sea-mine-in-strait-of-hormuz",
+     "reason": "Opened, dated 11/29. Iranian Navy claim that a tanker struck a mine; no independent confirmation or ship name was found in what I opened. Not scored."
+    },
+    {
+     "headline": "US military says it disabled merchant ship trying to breach Iran blockade",
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade",
+     "reason": "Opened, dated 11/27. A U.S. military statement reported as such; not examined further for manipulation and not scored."
+    },
+    {
+     "headline": "Saudi-led coalition says it destroyed 50 Houthi military targets across Yemen",
+     "outlet": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-50-houthi-military-targets-across-yemen/4139651",
+     "reason": "Opened, dated 11/26. An official battle-damage claim; no independent check was found in what I opened. Not scored."
+    },
+    {
+     "headline": "Yemen's Houthi rebels attack Saudi Arabia's largest oil refinery",
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/world/saudi-arabia/yemen-houthi-rebels-attack-saudi-arabia-largest-oil-refinery-rcna611319",
+     "reason": "Opened, dated 11/25, with Planet Labs satellite imagery via Reuters. Plain conflict news; not scored."
+    },
+    {
+     "headline": "Nvidia reinstates Jensen Huang as CEO",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/",
+     "reason": "Opened, dated 11/23. Plain corporate news citing the company board; not scored."
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "week": 49,
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
    "status": "in_progress",
    "psyops": [],
    "gaps": [
-    "Week in progress. It is scanned after it completes; not shown on the page."
+    "Week in progress (11/30-12/06). It is scanned after it completes; not shown on the page."
    ],
    "screened_not_scored": []
   }
