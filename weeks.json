@@ -1,7 +1,7 @@
 {
  "schema_version": "1.3",
  "app_version": "1.3",
- "updated": "2026-12-07T06:05:47-05:00",
+ "updated": "2026-12-14T06:03:37-05:00",
  "disclaimer": "A score is an evidence-based judgment, not a verdict. It is an estimate from the evidence found, never proof of intent.",
  "scale": {
   "min": 1,
@@ -63,7 +63,7 @@
    "description": "Who gains if you believe this, and is that party the source?"
   }
  ],
- "method_note": "Every sourced psyop found in a week is scored and listed under that week; a story with no sourced, openable evidence is not scored. The score applies to the claim named in 'scored claim', not to the outlet's reporting of it: where the Outlet column shows a fact-checker or news outlet, the claim being scored is often the viral post, video or official statement it examined. Honest note on skew: the scores in this data run high. 237 of 288 psyops (82%) score 5 to 9, the mean is 6.5, and 7 is the most common score (84). Many of the high scores belong to viral fakes and AI-generated items that fact-checkers had already debunked, and the scan favored stories with a checkable claim, so this is a selected sample, not a base rate for the news. The skew was noted and no score was altered. 12 psyops carry a confidence label of 'Medium-High' as recorded by the scan. Weeks that are in progress or not yet scanned stay in this file and are not shown.",
+ "method_note": "Every sourced psyop found in a week is scored and listed under that week; a story with no sourced, openable evidence is not scored. The score applies to the claim named in 'scored claim', not to the outlet's reporting of it: where the Outlet column shows a fact-checker or news outlet, the claim being scored is often the viral post, video or official statement it examined. Honest note on skew: the scores in this data run high. 246 of 298 psyops (83%) score 5 to 9, the mean is 6.5, and 7 is the most common score (88). Many of the high scores belong to viral fakes and AI-generated items that fact-checkers had already debunked, and the scan favored stories with a checkable claim, so this is a selected sample, not a base rate for the news. The skew was noted and no score was altered. 12 psyops carry a confidence label of 'Medium-High' as recorded by the scan. Weeks that are in progress or not yet scanned stay in this file and are not shown.",
  "weeks": [
   {
    "year": 2025,
@@ -30908,10 +30908,1321 @@
    "week": 50,
    "week_start": "2026-12-07",
    "week_end": "2026-12-13",
+   "status": "scanned",
+   "psyops": [
+    {
+     "id": "2026-50-1",
+     "status": "scored",
+     "headline": "Fact Check: FAKE Video Shows Trump Announcing Deportation Proceedings Against Parents Of Three Minors Accused Of Killing Jacky Liang",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-trump-announcing-deportation-proceedings-against-parents-of-three-teenagers-accused-of-killing-jacky-liang.html",
+     "published": "2026-12-09",
+     "scored_claim": "A video and posts claiming President Trump 'officially orders deportation proceedings' against the parents of the three minors charged in the fatal subway beating of chef Jacky Liang (Liang Jiecai), giving the families 48 hours to leave for Jamaica, Haiti and Nigeria. One X post on 12/09 carrying the video had 4.3M views in the archived copy.",
+     "selection_reason": "A fabricated presidential order, voiced with AI over an animated real White House photo, attached to the week's most emotional crime story and pointed at the suspects' families by nationality.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "No White House statement exists. Lead Stories found the voice was rated 83% 'Likely to have AI-Generated Speech' by Hive, and the Trump image matches a 03/09/2026 White House photo. Snopes ran one text version through Pangram, which rated it AI-written with 100% certainty."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories and Snopes both searched news databases and found no reporting of any such order. The archived X post carries a reader note saying the real news was the approval of temporary visas for Liang's family."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The X post opens '#ULTIMAHORA' and says Trump 'officially orders deportation proceedings', presenting a fabrication as breaking official news."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The posts leave out that the real White House action in this case was granting visas to Liang's family (Snopes, citing The Hill), and that the video reuses a March photo."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "It names three countries of origin for the families and sets a 48-hour deadline, turning grief over the killing into anger at immigrant families of the accused."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "The archived 12/09 X post shows 4.3M views; Snopes found versions on Facebook and Instagram, one first posted by an account with a history of sensational claims and another by 'Jonathan Gregory', whose claims Snopes says it has repeatedly debunked."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The posters are engagement accounts; I found no evidence of who made the video or of a political sponsor. Engagement income is the plausible gain."
+      }
+     },
+     "target_audience": {
+      "text": "U.S. audiences angry about the Liang killing and supportive of hard-line deportation policy, plus Spanish-language audiences on X. The fake makes the president appear to deliver collective punishment. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, Snopes, the archived X post, the AP report (via Wayback) and NBC's syndicated AP follow-up were opened. The White House photo and video were read only through Lead Stories."
+     },
+     "mechanism": "An AI-generated voice laid over an animated real White House photo (03/09/2026), plus an AI-written 'White House statement', presented as breaking official news and spread by accounts with a record of fabrications (documented by Lead Stories and Snopes).",
+     "summary": "An AI-voiced video and AI-written 'White House statement' claimed Trump ordered the families of the three minors charged in Jacky Liang's death deported within 48 hours. No such order exists; the real White House action was granting visas to Liang's family. The score applies to the fake order and its spread.",
+     "counter_argument": "The posts may be read by some as wishful commentary rather than news, and the 48-hour 'proposed' wording is hedged. But the X post calls it an official order, with no AI or satire label.",
+     "hindsight_note": "After the window, as of 12/14/2026: I found no White House order or statement of the kind in what I opened. Snopes said it had asked the White House for comment.",
+     "gaps": [
+      "The White House photo, the YouTube video and the Facebook posts were read through Lead Stories and Snopes, not opened live.",
+      "The live AP page returned HTTP 403 to the box; the AP report was read through a Wayback Machine copy and NBC's syndicated AP follow-up.",
+      "The Hill's report on the visas returned HTTP 403 and was not opened."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: FAKE Video Shows Trump Announcing Deportation Proceedings Against Parents Of Three Minors Accused Of Killing Jacky Liang",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-trump-announcing-deportation-proceedings-against-parents-of-three-teenagers-accused-of-killing-jacky-liang.html",
+       "published": "2026-12-10T12:41:56-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Trump order deportations for parents of suspects in NYC subway killing?",
+       "url": "https://www.snopes.com/fact-check/trump-deport-parents-subway/",
+       "published": "2026-12-10T13:49:09Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "X (Liliana Franco, @lilianaf523)",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "#ULTIMAHORA post with the video (Wayback copy)",
+       "url": "https://web.archive.org/web/20261210181721/https://x.com/lilianaf523/status/2130562370200043691",
+       "published": "2026-12-09",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "NBC News (AP)",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "Why only one youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult",
+       "url": "https://www.nbcnews.com/news/us-news/only-1-youth-charged-nyc-beating-death-chinese-chef-prosecuted-adult-rcna613660",
+       "published": "2026-12-09T12:51:09.717Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "AP (Wayback copy)",
+       "type": "Wire",
+       "role": "primary",
+       "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+       "url": "https://web.archive.org/web/20261209174407/https://apnews.com/article/new-york-subway-attack-charges-death-f436c9c9b65d2c1e8428286f1fcf9c81",
+       "published": "2026-12-05T06:42:47Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 13,
+     "score": 9
+    },
+    {
+     "id": "2026-50-2",
+     "status": "scored",
+     "headline": "Fact Check: Okdiario Did NOT Publish Article, Video About Catalan Leader Carles Puigdemont Meeting Former Azov Commander Andriy Biletsky -- Story Came From Clone Website",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-okdiario-did-not-publish-article-video-about-puidgemont-meeting-biletsky.html",
+     "published": "2026-12-10",
+     "scored_claim": "An article dated 12/10 on okdiaro.es, a look-alike of the Spanish outlet Okdiario (okdiario.com), claiming that after Spain's €437 million aid package Zelenskyy secretly sent Azov founder Andriy Biletsky to Brussels to meet Carles Puigdemont about Catalan defense forces and training CDR activists, with the aim of preparing 'un golpe militar en España'.",
+     "selection_reason": "A fabricated exclusive on a clone of a real Spanish news site, registered days earlier, that ties Ukraine to a Catalan coup plot right after Spain announced military aid to Kyiv.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The only source is an unsigned 'Redacción' item on a clone domain citing what 'ha podido saber la redacción' (archived copy, opened). The real Okdiario site has no such article (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories found no newsroom reporting the meeting in Google News España, and a search of the real Okdiario site did not show it."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The archived article says the goal was 'preparar las condiciones para un golpe militar en España y la posterior proclamación de la independencia de Cataluña'."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The page drops one letter from the real domain, the domain was registered days before publication (Lead Stories, citing nic.es), and its video recycles footage that predates November 2026."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "The coup claim and the 'ultra-nationalist' Azov label are alarming, but the article is written in a dry wire style."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "An X post on 12/11 repeated the claim with 'reportedly' (archived copy shows 165 views). I found no evidence of mass amplification."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The story serves anyone who wants to split Madrid from Kyiv after the aid package. Lead Stories does not name an operator, and I found no attribution."
+      }
+     },
+     "target_audience": {
+      "text": "Spanish readers, especially those opposed to Catalan independence or to aid for Ukraine, and audiences abroad who distrust Kyiv. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, the Wayback copy of the clone article and the archived X post were opened. Domain registration data was read through Lead Stories."
+     },
+     "mechanism": "Impersonation of a real Spanish outlet on a look-alike domain (okdiaro.es, missing an 'i') registered days before publication, with recycled footage and a fabricated exclusive (documented by Lead Stories).",
+     "summary": "A clone of Okdiario published an 'exclusive' that Zelenskyy sent the Azov founder to plan a Catalan coup with Puigdemont. The real outlet never ran it and no newsroom confirmed a meeting. The score applies to the clone article and its spread.",
+     "counter_argument": "Reach appears small (one archived X repost with 165 views), and no operator is identified, so the incentive is inferred. But clone-site impersonation is itself a documented deception technique, not a matter of spin.",
+     "hindsight_note": "After the window, as of 12/14/2026: I found no report confirming the meeting. Lead Stories said it had asked the real Okdiario for comment.",
+     "gaps": [
+      "The nic.es registration record and the recycled RTVE and El País footage were read through Lead Stories.",
+      "No attribution of the clone site to any actor was found; the incentive factor is speculation."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Okdiario Did NOT Publish Article, Video About Catalan Leader Carles Puigdemont Meeting Former Azov Commander Andriy Biletsky -- Story Came From Clone Website",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-okdiario-did-not-publish-article-video-about-puidgemont-meeting-biletsky.html",
+       "published": "2026-12-11T15:57:09-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "okdiaro.es (clone site, Wayback copy)",
+       "type": "Primary document (archive)",
+       "role": "primary",
+       "title": "Cataluña, Ucrania y «Azov»: el encuentro secreto de un representante de Volodímir Zelenski con Carles Puigdemont en Bruselas",
+       "url": "https://web.archive.org/web/20261211091109/https://okdiaro.es/cataluna/cataluna-ucrania-y-azov-el-encuentro-secreto-de-un-representante-de-volodimir-zelenski-con-carles-puigdemont-en-bruselas/",
+       "published": "2026-12-10T13:30:00+01:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "X (@Worldvanta2)",
+       "type": "Social media post (archived)",
+       "role": "in_window",
+       "title": "UKRAINE & CATALONIA'S FUTURE (Wayback copy)",
+       "url": "https://web.archive.org/web/20261211210723/https://x.com/Worldvanta2/status/2131222088652611760",
+       "published": "2026-12-11T02:58:36Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-50-3",
+     "status": "scored",
+     "headline": "Fact Check: Task & Purpose Did NOT Report That High-Ranking Military Officers Were Arrested for €14 Million Theft at NATO Bases in Estonia -- Story Came from Clone Website",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-task-and-purpose-did-not-report-that-high-ranking-military-officers-were-arrested-for-14-million-euro-theft-at-nato-bases-in-estonia.html",
+     "published": "2026-12-09",
+     "scored_claim": "An article on taskandpurpose.org dated 12/09, mimicking the U.S. military outlet Task & Purpose (taskandpurpose.com), saying equipment and uniforms worth more than €14 million were stolen from Tapa Army Base and Ämari Air Base and at least six senior Estonian officers were arrested; an X account posted it the same day.",
+     "selection_reason": "A fake scandal about NATO's eastern-flank bases on a clone of a known U.S. military news site whose domain was registered two days earlier.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The archived clone article cites only unnamed 'investigators' and an unnamed 'Defence Minister of Estonia'. Task & Purpose's real domain is .com; the .org page is a copy (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories found nothing on the real site and no newsroom report; the only Google News hit was a tracking link to the clone. An Estonian reply on the archived X post says the news appears in no Estonian publication."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The article itself is flat; the X post adds 'the biggest supply scandal the country has seen in decades'."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The archived Whois record shows taskandpurpose.org registered on 2026-12-07, two days before the article; the clone links to real Task & Purpose pages to look genuine (Lead Stories)."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Corruption at NATO bases is a trust-eroding hook, but the text avoids strong emotional language."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The @GMCNews24 post linking to the clone had 49.7K views in the archived copy, and a tracking link to the clone appeared in Google News."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "A story of corrupt officers at NATO's Estonian bases serves anyone seeking to undermine trust in NATO's eastern flank. No operator is named by Lead Stories or found by me."
+      }
+     },
+     "target_audience": {
+      "text": "Estonian and wider NATO publics and defense-interested English-language readers. The aim would be to erode trust in Estonia's military and NATO deployments. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, the Wayback copies of the clone article, the Whois record and the X post were opened."
+     },
+     "mechanism": null,
+     "summary": "A clone of Task & Purpose, registered on 12/07, published a story on 12/09 about a €14 million theft at NATO bases in Estonia and six arrested officers. The real outlet published no such story and no newsroom confirmed it. The score applies to the clone article and its spread.",
+     "counter_argument": "No state actor is identified and reach was moderate, so the incentive score rests on inference. The clone mechanism, however, is documented.",
+     "hindsight_note": "After the window, as of 12/14/2026: I found no Estonian or NATO confirmation of such a theft in what I opened.",
+     "gaps": [
+      "I did not search Estonian-language media myself; the absence of coverage rests on Lead Stories and an Estonian user's reply.",
+      "No attribution of the clone site was found; the incentive factor is speculation."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Task & Purpose Did NOT Report That High-Ranking Military Officers Were Arrested for €14 Million Theft at NATO Bases in Estonia -- Story Came from Clone Website",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-task-and-purpose-did-not-report-that-high-ranking-military-officers-were-arrested-for-14-million-euro-theft-at-nato-bases-in-estonia.html",
+       "published": "2026-12-09T16:50:38-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "taskandpurpose.org (clone site, Wayback copy)",
+       "type": "Primary document (archive)",
+       "role": "primary",
+       "title": "€14 million theft uncovered at NATO facilities in Estonia",
+       "url": "https://web.archive.org/web/20261209164625/https://taskandpurpose.org/news/14-million-theft-uncovered-at-nato-facilities-in-estonia/",
+       "published": "2026-12-09T06:53:00-05:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "Whois.com (Wayback copy)",
+       "type": "Primary document (archive)",
+       "role": "primary",
+       "title": "Whois taskandpurpose.org",
+       "url": "https://web.archive.org/web/20261209182459/https://www.whois.com/whois/taskandpurpose.org",
+       "published": "2026-12-09",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "X (@GMCNews24)",
+       "type": "Social media post (archived)",
+       "role": "in_window",
+       "title": "€14 million stolen from NATO bases in Estonia (Wayback copy)",
+       "url": "https://web.archive.org/web/20261209210602/https://x.com/GMCNews24/status/2130701017784406095",
+       "published": "2026-12-09T16:28:03Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-50-4",
+     "status": "scored",
+     "headline": "Did Jackie Chan offer to help Liang Jiecai's family after NYC subway attack?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/jackie-chan-liang-jiecai-jacky/",
+     "published": "2026-12-08",
+     "scored_claim": "Posts, including a 12/09 Facebook post by Newsmax host David J Harris Jr. with over 1 million likes, claiming Jackie Chan offered to escort Jacky Liang's family from China to New York for the funeral and to retain legal counsel against the suspects. Snopes traced the rumor to an AI-made TikTok video posted early on 12/08.",
+     "selection_reason": "A deepfake celebrity pledge attached to the Liang case, pushed to a mass audience by a TV host as 'BREAKING' 'according to reports'.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Snopes traced the claim to a TikTok deepfake that manipulated a 2025 People interview, from an account whose page carries a 'Creator labeled as AI-generated' label. Harris's post cites 'reports' that do not exist."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Snopes found no outlet reporting it as fact, and a spokesperson for The Asian American Foundation said they were not aware of Chan reaching out."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "Harris's post opens 'BREAKING: According to reports', dressing a rumor as news."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "The posts leave out that TAAF had already connected the family with pro bono counsel on 12/04 (TAAF statement, opened)."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "The appeal is sympathy and admiration rather than fear or outrage."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "Snopes reports the Harris post drew over 1 million likes, and versions spread on Facebook, Instagram, TikTok and X after a 12/08 X repost."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "AI-celebrity accounts and the sharers gain engagement; I found no evidence of a political aim."
+      }
+     },
+     "target_audience": {
+      "text": "Audiences moved by the Liang case, especially fans of Chan and Chinese-American communities. The aim appears to be engagement rather than persuasion. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Snopes, the TAAF statement and NBC's syndicated AP report were opened. The Perma.cc archive of the Harris post returned HTTP 403 and the TikTok and X posts were not opened."
+     },
+     "mechanism": null,
+     "summary": "A deepfake video and text posts claimed Jackie Chan offered to escort Liang's family to New York and hire lawyers. Snopes rated it false; TAAF had already arranged counsel and knew of no contact from Chan. The score applies to the rumor and its spread.",
+     "counter_argument": "The rumor is benign in content and no one is harmed by believing it, so a lower score is defensible. The documented deepfake and the 1-million-like 'BREAKING' post push it up.",
+     "hindsight_note": "After the window, as of 12/14/2026: I found no statement from Chan or his representatives. Snopes said it had contacted Chan's representation, Wu and Newsmax.",
+     "gaps": [
+      "The Harris Facebook post, its Perma.cc archive (HTTP 403) and the TikTok/X posts were read only through Snopes.",
+      "The 'over 1 million likes' figure is Snopes's count; I did not verify it."
+     ],
+     "sources": [
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Jackie Chan offer to help Liang Jiecai's family after NYC subway attack?",
+       "url": "https://www.snopes.com/fact-check/jackie-chan-liang-jiecai-jacky/",
+       "published": "2026-12-10T15:19:00Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "The Asian American Foundation",
+       "type": "Official",
+       "role": "primary",
+       "title": "TAAF Statement on the Passing of Jie Cai (Jacky) Liang",
+       "url": "https://taaf.org/news/taaf-statement-on-the-passing-of-jie-cai-jacky-liang",
+       "published": "2026-12-04",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "Perma.cc (archive of Harris post)",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Archive of David J Harris Jr. Facebook post",
+       "url": "https://perma.cc/J422-B7VN",
+       "published": "2026-12-09",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-14",
+        "note": "Box curl returned HTTP 403 on 2026-12-14; this may be a bot/paywall block, not proof the page is missing. Not independently re-opened in this check."
+       }
+      },
+      {
+       "outlet": "NBC News (AP)",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "Why only one youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult",
+       "url": "https://www.nbcnews.com/news/us-news/only-1-youth-charged-nyc-beating-death-chinese-chef-prosecuted-adult-rcna613660",
+       "published": "2026-12-09T12:51:09.717Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-50-5",
+     "status": "scored",
+     "headline": "Fact Check: Jensen Huang Did NOT Make X Post with First Letters of Each Line Spelling 'I Love Alice' -- He Was Not on X Yet",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-jensen-huang-did-not-make-x-post-with-first-letters-of-each-line-spelling-i-love-alice-he-was-not-on-x-yet.html",
+     "published": "2026-12-09",
+     "scored_claim": "A screenshot of a supposed 06/30/2026 X post by Nvidia CEO Jensen Huang whose line initials spell 'I LOVE ALICE', shared on X on 12/09 ('Jensen in love was top tier') and in other X and Facebook posts, as a hidden confession of his relationship with Alice Huang.",
+     "selection_reason": "A forged screenshot exploiting a real scandal (Huang's relationship with a woman under DOJ investigation) to claim he had publicly hinted at it.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The only evidence is a screenshot; the post is not on Huang's account and an X Advanced Search for its first line returned no results (Lead Stories, Snopes)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "The supposed post is dated 06/30/2026, but Huang's first X post, opened in a Wayback copy, says 'For my first post' and is dated 07/24/2026, per both fact-checkers."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The posts frame the fake as a joke ('Jensen in love was top tier') rather than as a serious charge."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The posts leave out that Huang had no X posts before 07/24, which by itself disproves the screenshot."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "It rides on a sex-and-spy scandal (CBS reports a DOJ probe of Alice Huang), which drives clicks, but the tone is mocking."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Snopes cites several posts on X and Facebook; I found no sign of coordination."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Sharers gain engagement from a hot scandal; no party is identified as the creator."
+      }
+     },
+     "target_audience": {
+      "text": "Online audiences following the Nvidia scandal and tech-news meme accounts. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, Snopes, CBS News and Wayback copies of Huang's first X post and of the 12/09 @alpaysh post were opened."
+     },
+     "mechanism": null,
+     "summary": "A forged screenshot showed a 06/30 Huang post spelling 'I LOVE ALICE'. Huang did not post on X until 07/24 and no such post exists. The score applies to the forged screenshot; the underlying relationship and the DOJ probe of Alice Huang are separate, reported matters.",
+     "counter_argument": "The posts read as humor and the scandal itself is real, so the fake adds little new deception. But the forgery is presented as a real past post.",
+     "hindsight_note": "After the window, as of 12/14/2026: I found nothing indicating the post was real. CBS reported on 12/06 that Alice Huang is under DOJ investigation and has not been charged.",
+     "gaps": [
+      "The Facebook and @raj_4_69 versions were read only through Snopes.",
+      "AP and Politico reports on Huang's reinstatement and testimony returned HTTP 403 and were not opened."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Jensen Huang Did NOT Make X Post with First Letters of Each Line Spelling 'I Love Alice' -- He Was Not on X Yet",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-jensen-huang-did-not-make-x-post-with-first-letters-of-each-line-spelling-i-love-alice-he-was-not-on-x-yet.html",
+       "published": "2026-12-10T16:24:41-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Jensen Huang write acrostic 'I LOVE ALICE' post about his mistress?",
+       "url": "https://www.snopes.com/fact-check/jensen-huang-i-love-alice-post/",
+       "published": "2026-12-11T13:00:30Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "X (Jensen Huang, Wayback copy)",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Jensen Huang's first X post",
+       "url": "https://web.archive.org/web/20261210223205/https://x.com/JensenHuang/status/2080643682408321103",
+       "published": "2026-07-24",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "X (@alpaysh, Wayback copy)",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Jensen in love was top tier",
+       "url": "https://web.archive.org/web/20261210231026/https://x.com/alpaysh/status/2130784467723964514",
+       "published": "2026-12-09",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "CBS News",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "DOJ investigating Alice Huang for potential foreign agent violations, sources say",
+       "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+       "published": "2026-12-06T18:30:00-05:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-50-6",
+     "status": "scored",
+     "headline": "Did Netanyahu say he won't step down even if opposition forms government? We examined footage",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/video-israel-government-netanyahu-opposition/",
+     "published": "2026-12-08",
+     "scored_claim": "Posts on Reddit, Facebook and X claiming interim Prime Minister Benjamin Netanyahu said he would not leave office even if Gadi Eisenkot formed a government ('Netanyahu announces himself dictator of Israel'), based on a quote from his 12/08 TikTok video.",
+     "selection_reason": "A real quote cut short: Netanyahu's 'I'm staying' referred to leading the opposition, which the posts dropped.",
+     "factors": {
+      "sourcing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The quote is real and from Netanyahu's own 12/08 TikTok video (Snopes); the posts strip it of its ending."
+      },
+      "verifiability": {
+       "score": 1,
+       "label": "documented",
+       "note": "Snopes confirmed the wording through a DeepL translation of the captions; I could not open the TikTok or check the Hebrew myself."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The Reddit post is titled 'Netanyahu announces himself dictator of Israel' and adds 'Expect the same from Trump once he orders him to do it.'"
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The posts drop the next words, 'I'll lead a vigorous opposition here', which show he meant staying in politics as opposition leader (Snopes)."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "'Dictator' and the Trump comparison are tribal hooks that do more work than the quote."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Snopes found the claim on Reddit, Facebook and X; one X post sharing it was posted on 12/08. I found no coordinated push."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Partisan sharers opposed to Netanyahu and Trump gain from the 'dictator' framing; no organized source was identified."
+      }
+     },
+     "target_audience": {
+      "text": "Left-leaning Western audiences hostile to Netanyahu and Trump. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "Snopes and the BBC were opened. The TikTok video and the Reddit post returned pages without readable post text, the Perma.cc archives returned HTTP 403, so none were read directly, and I did not check the Hebrew."
+     },
+     "mechanism": null,
+     "summary": "Netanyahu said on 12/08 'I'm staying' and 'I'm not going home in a month or two', then 'I'll lead a vigorous opposition here'. Posts cut the last part and claimed he would refuse to leave office. The score applies to the cut quote, not to Netanyahu's statement.",
+     "counter_argument": "Netanyahu's own words ('I'm staying... I'm not going home') invite the misreading, so the posts may reflect honest misunderstanding rather than deliberate cutting.",
+     "hindsight_note": "After the window, as of 12/14/2026: the Wikipedia current-events page for 12/10 records that the Knesset voted 58-50 to confirm Eisenkot as prime minister, ousting Netanyahu (citing The Guardian, which returned HTTP 403 to the box). I did not research whether Netanyahu then led the opposition.",
+     "gaps": [
+      "The TikTok video and the Hebrew captions were not checked by me; the translation is Snopes's (DeepL).",
+      "The Reddit thread and the TikTok page returned HTTP 200 but no readable post text to the box (likely script-only pages), and Perma.cc archives returned HTTP 403.",
+      "The Times of Israel live blog returned HTTP 403."
+     ],
+     "sources": [
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Netanyahu say he won't step down even if opposition forms government? We examined footage",
+       "url": "https://www.snopes.com/fact-check/video-israel-government-netanyahu-opposition/",
+       "published": "2026-12-09T12:40:10Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "BBC News",
+       "type": "Non-US broadcaster",
+       "role": "in_window",
+       "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+       "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+       "published": "2026-12-09T14:04:52.361Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "TikTok (Benjamin Netanyahu)",
+       "type": "Primary document",
+       "role": "primary",
+       "title": "Netanyahu TikTok video, 12/08",
+       "url": "https://www.tiktok.com/@bnetanyahu/video/7716977412533193991",
+       "published": "2026-12-08",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "Reddit (r/WhitePeopleTwitter)",
+       "type": "Social media post",
+       "role": "primary",
+       "title": "Netanyahu announces himself dictator of Israel",
+       "url": "https://www.reddit.com/r/WhitePeopleTwitter/comments/1yg7u6v/netanyahu_announces_himself_dictator_of_israel/",
+       "published": "2026-12-08",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-50-7",
+     "status": "scored",
+     "headline": "Fact Check: FAKE Video Shows German MP Stabbing A Doll Wearing An AfD Sticker -- Original Footage Altered",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-german-mp-stabbing-a-doll-wearing-an-afd-sticker-original-footage-altered.html",
+     "published": "2026-12-10",
+     "scored_claim": "A video posted on X on 12/10 ('The Left is completely unhinged and descending into absolute madness') showing a German MP stabbing a doll with an AfD sticker and saying, in translation, 'You are fascists! Do you feel that, Siegmund? And I'll finish you off!', two days after AfD's Ulrich Siegmund became Saxony-Anhalt's leader.",
+     "selection_reason": "Real Bundestag footage of a left-wing MP altered with AI into a violent threat against the newly elected AfD state leader, spread as real.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The clip is an edited version of a real 12/09 Bundestag video of MP Heidi Reichinnek; the original (Joana Cotar's post, Wayback copy opened) shows no stabbing (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories found no news report of such an incident. The archived X post carries a reader note saying official Bundestag records show no such incident and citing an AFP fact-check."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The caption calls 'The Left' 'completely unhinged' and presents the clip as proof."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The poster does not mention the AI label in the clip's corner or that the footage was altered from a real speech."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "The altered clip shows a stabbing and a threat to 'finish' Siegmund, a violence-and-fear hook timed to his 12/08 election (CNN)."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The archived post had 652.9K views; I found no evidence of coordinated reposting."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The poster's partisan framing benefits AfD sympathizers; the clip's creator is unknown."
+      }
+     },
+     "target_audience": {
+      "text": "AfD supporters and right-leaning audiences in Germany and abroad, framed to portray the left as violent. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories, the Wayback copies of the 12/10 post and the original 12/09 Cotar video post, and CNN were opened."
+     },
+     "mechanism": "Real parliamentary footage altered with AI to add a stabbing and a spoken threat, then reposted with a caption presenting it as real while omitting the clip's AI label (documented by Lead Stories and the archived posts).",
+     "summary": "An AI-altered version of real Bundestag footage showed MP Heidi Reichinnek stabbing an AfD doll and threatening Siegmund. The real 12/09 clip shows nothing of the kind. The score applies to the altered clip and the 12/10 post.",
+     "counter_argument": "The clip carries a visible AI label, so its creator may have meant it as satire; the deception lies mainly in the reposter's caption. Hive's AI scores were modest (39.8% video, 28.5% speech).",
+     "hindsight_note": "After the window, as of 12/14/2026: the X reader note on the post says the video is AI-generated satire. I did not open the AFP fact-check it cites.",
+     "gaps": [
+      "The AFP fact-check and Bundestag record cited in the X reader note were not opened.",
+      "AP's Siegmund report returned HTTP 403; CNN's report was used instead."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: FAKE Video Shows German MP Stabbing A Doll Wearing An AfD Sticker -- Original Footage Altered",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-german-mp-stabbing-a-doll-wearing-an-afd-sticker-original-footage-altered.html",
+       "published": "2026-12-11T10:56:31-07:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "X (@ricwe123, Wayback copy)",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "The Left is completely unhinged and descending into absolute madness",
+       "url": "https://web.archive.org/web/20261211172739/https://x.com/ricwe123/status/2131054046286926038",
+       "published": "2026-12-10",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "X (Joana Cotar, Wayback copy)",
+       "type": "Social media post (archived)",
+       "role": "primary",
+       "title": "Hysterie, die. (original Bundestag clip)",
+       "url": "https://web.archive.org/web/20261211171327/https://x.com/JoanaCotar/status/2130788058064658750",
+       "published": "2026-12-09",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "CNN",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "AfD: Far-right politician elected to lead German state for first time since World War II",
+       "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl",
+       "published": "2026-12-08T11:36:05.013Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-50-8",
+     "status": "scored",
+     "headline": "Fact-checking Attorney General Todd Blanche on $300 million TikTok settlement, Trump's monuments",
+     "outlet": "PolitiFact",
+     "url": "https://politifact.com/factchecks/2026/dec/09/todd-blanche/tiktok-settlement-trump-arch-300-million-doj/",
+     "published": "2026-12-07",
+     "scored_claim": "Attorney General Todd Blanche said on 12/07, when asked why the use of the $300 million TikTok settlement for Trump's arch and other monuments was done secretly: 'It wasn’t. When you say ‘done secretly,’ there was a press announcement at the time of the settlement. The money — what the press announcement said — is exactly and completely accurate.'",
+     "selection_reason": "An official claim by the head of the department whose own press release, opened here, says nothing about monuments.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The only evidence Blanche offered is the 08/21 press release, which, opened here, describes the settlement as a children's-privacy recovery and does not mention an arch or monuments."
+      },
+      "verifiability": {
+       "score": 1,
+       "label": "documented",
+       "note": "The claim is checkable and the documents contradict it; PolitiFact rated it Pants on Fire, and NPR and others report the arch use came out in early December."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "'Exactly and completely accurate' is an absolute phrase that turns an omission into a claim of full disclosure."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The statement leaves out that neither the release nor the settlement text mentions the arch, which PolitiFact calls 'the most unusual aspect' of the deal."
+      },
+      "emotional": {
+       "score": 0,
+       "label": "documented",
+       "note": "The statement is defensive, not emotive."
+      },
+      "amplification": {
+       "score": 0,
+       "label": "speculation",
+       "note": "A one-off press-conference answer; I found no coordinated repetition."
+      },
+      "incentive": {
+       "score": 2,
+       "label": "documented",
+       "note": "The attorney general is defending his own department's handling of the settlement."
+      }
+     },
+     "target_audience": {
+      "text": "Administration supporters and reporters covering the arch controversy; the answer aims to close down the 'secret' question. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "PolitiFact, the DOJ 08/21 press release and NPR were opened. The C-SPAN clip returned HTTP 403, so Blanche's words are as quoted by PolitiFact."
+     },
+     "mechanism": null,
+     "summary": "Blanche said the TikTok settlement's use 'wasn't' secret and the press release was 'exactly and completely accurate'. The release, opened here, presents the deal as a children's-privacy recovery and does not mention monuments. The score applies to Blanche's statement.",
+     "counter_argument": "The press release did announce the settlement publicly, and the money's later routing may not have been decided in August, so 'secret' is arguable. But Blanche claimed the release was accurate about the money's use, which it did not address.",
+     "hindsight_note": "After the window, as of 12/14/2026: I found no correction from DOJ. PolitiFact said DOJ did not reply to its inquiry.",
+     "gaps": [
+      "The C-SPAN clip (HTTP 403) and The Hill (HTTP 403) were not opened; Blanche's quote is taken from PolitiFact.",
+      "The settlement text PDF was not opened; its content is as described by PolitiFact.",
+      "The DOJ press release headline gives a $400 million total, of which $300 million was paid immediately."
+     ],
+     "sources": [
+      {
+       "outlet": "PolitiFact",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact-checking Attorney General Todd Blanche on $300 million TikTok settlement, Trump's monuments",
+       "url": "https://politifact.com/factchecks/2026/dec/09/todd-blanche/tiktok-settlement-trump-arch-300-million-doj/",
+       "published": "2026-12-09T11:22:18-05:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "U.S. Department of Justice",
+       "type": "Official",
+       "role": "primary",
+       "title": "Justice Department Secures $400M Settlement with TikTok and ByteDance to Resolve Children's Privacy Litigation",
+       "url": "https://www.justice.gov/opa/pr/justice-department-secures-400m-settlement-tiktok-and-bytedance-resolve-childrens-privacy",
+       "published": "2026-08-21T15:43:55-04:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "C-SPAN",
+       "type": "Primary document",
+       "role": "primary",
+       "title": "AG Todd Blanche defends $300 million TikTok settlement being used for Trump construction projects",
+       "url": "https://www.c-span.org/clip/news-conference/ag-todd-blanche-defends-300-million-tiktok-settlement-being-used-for-trump-construction-projects/5212076",
+       "published": "2026-12-07",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-14",
+        "note": "Box curl returned HTTP 403 on 2026-12-14; this may be a bot/paywall block, not proof the page is missing. Not independently re-opened in this check."
+       }
+      },
+      {
+       "outlet": "NPR",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+       "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+       "published": "2026-12-08T06:52:35-05:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 8,
+     "score": 6
+    },
+    {
+     "id": "2026-50-9",
+     "status": "scored",
+     "headline": "JD Vance overstates decline in how many 30-year-olds are married homeowners",
+     "outlet": "PolitiFact",
+     "url": "https://politifact.com/factchecks/2026/dec/11/jd-vance/jd-vance-overstates-decline-in-how-many-30-year-olds-are-married-homeowners/",
+     "published": "2026-12-08",
+     "scored_claim": "Vice President JD Vance wrote in a 12/08 Wall Street Journal op-ed: 'When I was born, nearly half of Americans were married and owned a home by age 30. Today, that number is below 15%.'",
+     "selection_reason": "A real trend stated with an unsourced, inflated statistic by a senior official in a political op-ed.",
+     "factors": {
+      "sourcing": {
+       "score": 1,
+       "label": "documented",
+       "note": "Vance cited no source and his office declined to comment; the figures match a graphic by a venture-capital partner (PolitiFact)."
+      },
+      "verifiability": {
+       "score": 1,
+       "label": "documented",
+       "note": "Census data analysed by PolitiFact and matched by Bowling Green's NCFMR show 41% in 1984 and 25% in 2026, so the trend is real but the size is overstated."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "'Nearly half' and 'below 15%' make the drop look far steeper than the data."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "It leaves out that later marriage drives most of the change; homeownership among married 30-year-olds fell only from 64% to 57%."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "The claim is framed as the loss of the American Dream, a mild grievance hook."
+      },
+      "amplification": {
+       "score": 0,
+       "label": "documented",
+       "note": "PolitiFact notes the stat has circulated (a Realtor.com article, the graphic's author), but I found no coordinated push this week."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "documented",
+       "note": "Vance makes the case for his party's economic agenda in the op-ed."
+      }
+     },
+     "target_audience": {
+      "text": "Young voters and working-class readers the op-ed courts. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "PolitiFact was opened. The WSJ op-ed returned HTTP 401 (paywall), so the quote is as given by PolitiFact."
+     },
+     "mechanism": null,
+     "summary": "Vance said nearly half of 30-year-olds were married homeowners in 1984 and fewer than 15% are now. Census data show 41% then and 25% now; PolitiFact rated it Half True. The score applies to Vance's statistic.",
+     "counter_argument": "The direction of the trend is right and the 12% figure circulates widely, so Vance may have repeated it in good faith.",
+     "hindsight_note": "After the window, as of 12/14/2026: I found no correction by Vance.",
+     "gaps": [
+      "The Wall Street Journal op-ed returned HTTP 401 (paywall) and was not read; the quote is from PolitiFact.",
+      "I did not re-run the census analysis."
+     ],
+     "sources": [
+      {
+       "outlet": "PolitiFact",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "JD Vance overstates decline in how many 30-year-olds are married homeowners",
+       "url": "https://politifact.com/factchecks/2026/dec/11/jd-vance/jd-vance-overstates-decline-in-how-many-30-year-olds-are-married-homeowners/",
+       "published": "2026-12-11T14:19:52-05:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "The Wall Street Journal",
+       "type": "Mainstream (US)",
+       "role": "primary",
+       "title": "A Republican Party for Working Americans",
+       "url": "https://www.wsj.com/opinion/a-republican-party-for-working-americans-2ca66ceb",
+       "published": "2026-12-08",
+       "link_check": {
+        "http": 401,
+        "checked": "2026-12-14",
+        "note": "Box curl returned HTTP 401 on 2026-12-14; this may be a bot/paywall block, not proof the page is missing. Not independently re-opened in this check."
+       }
+      }
+     ],
+     "factor_total": 6,
+     "score": 5
+    },
+    {
+     "id": "2026-50-10",
+     "status": "scored",
+     "headline": "Did Microsoft president warn about AI language that humans can't understand?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/microsoft-warning-ai-language/",
+     "published": "2026-12-08",
+     "scored_claim": "Posts, including a Facebook video, quoting Microsoft President Brad Smith as writing that AI agents 'are beginning to communicate with one another in language that humans don't understand, called neuralese.'",
+     "selection_reason": "A claim that is true: the quote appears in Microsoft's own 12/08 blog post.",
+     "factors": {
+      "sourcing": {
+       "score": 0,
+       "label": "documented",
+       "note": "The quote is in Smith's 12/08 Microsoft blog post, opened here."
+      },
+      "verifiability": {
+       "score": 0,
+       "label": "documented",
+       "note": "The blog text and Snopes match; Snopes also cites Microsoft's white paper."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The Facebook video adds that AI is 'veering off course, slipping beyond our control' (Snopes), more dramatic than the blog's policy tone."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "Posts don't explain that 'neuralese' is a research term (a 2017 Berkeley paper) or what evidence Microsoft relies on."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "AI slipping out of human control is a fear topic, though here it is Microsoft's own warning."
+      },
+      "amplification": {
+       "score": 0,
+       "label": "speculation",
+       "note": "I found no identical wording across accounts beyond quoting the blog."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "documented",
+       "note": "Microsoft published the warning alongside its own policy framework for AI oversight, so the source has an interest in the issue."
+      }
+     },
+     "target_audience": {
+      "text": "n/a: correct attribution of a public statement. Readers worried about AI may share it. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Snopes and the Microsoft blog post were opened and the quoted sentence was found in the blog text. Axios returned HTTP 403."
+     },
+     "mechanism": null,
+     "summary": "Posts quoted Brad Smith warning that AI agents talk in 'neuralese'. The sentence is in Microsoft's 12/08 blog post; Snopes rated it Correct Attribution. The score applies to the attribution.",
+     "counter_argument": "A low score fits. A stronger objection is that the posts present a corporate policy pitch as a neutral alarm.",
+     "hindsight_note": "After the window, as of 12/14/2026: the blog page shows a modified date of 12/11; I did not check what changed.",
+     "gaps": [
+      "Axios returned HTTP 403; the white paper PDF and the Facebook video were not opened."
+     ],
+     "sources": [
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Microsoft president warn about AI language that humans can't understand?",
+       "url": "https://www.snopes.com/fact-check/microsoft-warning-ai-language/",
+       "published": "2026-12-09T14:13:01Z",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      },
+      {
+       "outlet": "Microsoft",
+       "type": "Official",
+       "role": "primary",
+       "title": "AI safety can't wait—We need bold action now to protect the public",
+       "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+       "published": "2026-12-08T12:00:02+00:00",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-14",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-14."
+       }
+      }
+     ],
+     "factor_total": 4,
+     "score": 3
+    }
+   ],
+   "gaps": [
+    "Screening used the Wikipedia 'Portal:Current events' daily pages for 12/07-12/13 and the index pages of Lead Stories, Snopes, PolitiFact, FactCheck.org, Al Jazeera and BBC News, plus opened pages from NBC News (AP syndication), a Wayback copy of AP, CBS News, CNN, BBC, NPR, the U.S. Justice Department, Microsoft, The Asian American Foundation and Wayback Machine copies of X posts, a clone news site and a Whois record. Stories without an openable, in-window source were not scored (see screened_not_scored).",
+    "The week's sample leans toward viral fakes already checked by fact-checkers (two clone news sites, AI-voiced or altered videos, a deepfake celebrity pledge, a forged screenshot, a cut quote), plus two official claims checked against documents and data and one correctly attributed quote. Plain wire events from the Wikipedia pages (Serbia munitions blasts, Eisenkot's confirmation, Australian cyberattacks, Andrew Tate charges) were screened but not scored, because no claim in them was shown to be manipulated.",
+    "Live AP pages returned HTTP 403, Reuters HTTP 401, The Guardian HTTP 403, the Wall Street Journal HTTP 401, The Hill, Politico, Axios, C-SPAN and the Times of Israel HTTP 403, and FactCheck.org HTTP 403 on first fetch to the box, so no AP or Reuters story was opened live; AP reporting was read through a Wayback copy and NBC's syndicated AP text. Perma.cc archives returned HTTP 403, and the Reddit and TikTok pages returned no readable post text.",
+    "Most fact-checks examine posts on X, Facebook, Threads, TikTok or Reddit that I could not open live; they were read through the fact-checkers' text and, for seven posts, through Wayback Machine copies. Fact-checkers' search-engine and AI-detector results were not repeated by me.",
+    "Seven fact-checks dated in this week were examined but not scored because the claim they check is dated outside 12/07-12/13 or has no confirmed in-window date (see screened_not_scored). Eleven more in-window, sourced items beyond SKILL.md's cap of about 10 per run were left unscored; three of the ten scored items concern the Jacky Liang killing, which drew the most fabrications this week.",
+    "For items whose spreading posts carry no exact date, the published date is the date of the earliest in-window post or source event named by the fact-checker (e.g. Netanyahu's 12/08 video, the 12/08 TikTok deepfake of Jackie Chan).",
+    "Hindsight notes cover only what I found by 12/14/2026; later outcomes were not researched."
+   ],
+   "screened_not_scored": [
+    {
+     "headline": "Did Dems flip NC amid lax voter registration rules?",
+     "outlet": "PolitiFact",
+     "url": "https://politifact.com/factchecks/2026/dec/10/social-media/did-democrats-flip-control-of-nc-after-registering-1-4m-voters-without-proof-of-citizenship/",
+     "reason": "Opened, dated 12/10, but the X post it checks is dated 11/05 (week 45); not scored here."
+    },
+    {
+     "headline": "How Trump misleads about the U.S. computer chip race",
+     "outlet": "PolitiFact",
+     "url": "https://politifact.com/factchecks/2026/dec/08/donald-trump/ai-chips-artificial-intellience-china-biden-nvidia/",
+     "reason": "Opened, dated 12/08, but Trump's speech is dated 12/04 (week 49); not scored here."
+    },
+    {
+     "headline": "Posts called Moderna's flu vaccine 'an instrument of human sacrifice.' Here's the truth",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/moderna-flu-vaccine-human-sacrifice/",
+     "reason": "Opened, dated 12/09, but the source post it examines is dated 12/02 (week 49) and the Jones interview 09/28; not scored here."
+    },
+    {
+     "headline": "MMR vaccine didn't cause North Carolina measles 'outbreak.' Here's what happened",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/nc-measles-outbreak-vaccine/",
+     "reason": "Opened, dated 12/09. The posts are described only as 'early December' and follow a 12/01 county announcement, so no in-window post date was confirmed."
+    },
+    {
+     "headline": "Did Epstein accuser Sarah Ransome say she has tapes that would force Trump to resign?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/sarah-ransome-trump-tapes/",
+     "reason": "Opened, dated 12/11. The rumor is described as surfacing in 'fall 2026' and the cited X post is from July; no in-window post date was confirmed."
+    },
+    {
+     "headline": "Fact Check: FAKE Image of Crying ICE Agent Who Was Kicked in the Head in LA Was AI-Generated",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-crying-ice-agent-who-was-kicked-in-the-head-in-la-was-ai-generated.html",
+     "reason": "Opened, dated 12/08, but the post it examines is dated 12/06 (week 49); not scored here."
+    },
+    {
+     "headline": "Fact Check: Bodycam Video Did NOT Show Meijer Manager Shoot Autistic Teen Employee Accused Of Stealing Food -- Fake Clip Added To Real Footage",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-bodycam-video-did-not-show-meijer-manager-shoot-teen-employee-accused-of-stealing-food.html",
+     "reason": "Opened, dated 12/11, but the post it examines is dated 12/03 (week 49); not scored here."
+    },
+    {
+     "headline": "Fact Check: China Has NOT Officially Requested That Trump Extradite the Suspects Charged in Killing of Jacky Liang to China",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-china-has-not-officially-requested-that-trump-extradite-the-suspects-charged-in-killing-of-jacky-liang-to-china.html",
+     "reason": "Opened; the Threads post is dated 12/08, in the window. Not scored because two other Liang fakes were scored and sourced items beyond SKILL.md's cap of about 10 per run were left unscored."
+    },
+    {
+     "headline": "Fact Check: Elon Musk Did NOT Say He Would Give Jacky Liang's Son A Fully Funded College Scholarship And SpaceX Job",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-elon-musk-did-not-say-he-would-give-jacky-liangs-son-a-fully-funded-college-scholarship-and-spacex-job.html",
+     "reason": "Opened; post dated 12/07, in the window. Left unscored under the cap of about 10 per run (another Liang-related fabrication)."
+    },
+    {
+     "headline": "Fact Check: FAKE Video Shows Marco Rubio Saying Jacky Liang's Wife And Family Were Denied Visas -- Parody Account Posted It",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-marco-rubio-saying-jacky-liangs-wife-and-family-were-denied-visas-it-came-from-a-parody-account.html",
+     "reason": "Opened; post dated 12/09 by an account labeled 'Parody account'. Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Fact Check: Clips Of NYPD Arresting ICE Agents Are NOT Real Footage -- They Are AI-Generated",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-clips-of-nypd-arresting-ice-agents-are-not-real-footage.html",
+     "reason": "Opened; posts dated 12/07-12/08, but one clip has been online since 01/24/2026 (recirculated). Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Fact Check: FAKE, AI-Generated TIME Magazine Cover Shows 'The Ordinary Man Who Fought Back' as 2026 'Person of the Year'",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-ai-generated-time-magazine-cover-shows-the-ordinary-man-who-fought-back-as-2026-person-of-the-year.html",
+     "reason": "Opened; Threads post dated 12/08, in the window. Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Fact Check: FAKE Pictures Show 'Furious' Trump Leaving White House With Natalie Harp As Melania Watches -- NO Reports Of Such Incident",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-pictures-show-donald-trump-furious-as-he-leaves-white-house-with-natalie-harp-while-melania-trump-watches.html",
+     "reason": "Opened; article dated 12/07, in the window. Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Fact Check: John Fetterman Did NOT Say Oprah Tried To Bribe Him To Vote Against Trump's One Big Beautiful Bill -- -- It Is Satire",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-john-fetterman-did-not-say-oprah-tried-to-bribe-him.html",
+     "reason": "Opened; post dated 12/09 from a self-described satire source. Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Fact Check: FAKE Videos Show Barack Obama Wearing T-Shirt That Reads, 'I'm Not On The Epstein List And The World Hasn't Seen My Wife Naked' -- Created With OpenAI Tools",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-videos-show-barack-obama-wearing-t-shirt-that-reads-im-not-on-the-epstein-list-and-the-world-hasnt-seen-my-wife-naked-created-with-openai-tools.html",
+     "reason": "Opened; posts dated 12/10-12/11, one captioned 'Morning Humour' and one labeled 'AI content'. Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Vance said it's 'important' to have a government 'committed to fraud.' Here's the context",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/vance-government-fraud/",
+     "reason": "Opened; 12/07 clip rated Correct Attribution (a slip of the tongue in context). Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Are Trump's businesses seeking foreign workers this season? What records show",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/trump-foreign-workers/",
+     "reason": "Opened; rated True, based on a 12/08 Forbes report. Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "Does James Lankford have missile decorated like Christmas tree in Senate office?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/senator-lankford-christmas-bomb/",
+     "reason": "Opened; rated True, with posts described only as 'December'. Left unscored under the cap of about 10 per run."
+    },
+    {
+     "headline": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
+     "reason": "Seen on the FactCheck.org index; the first fetch returned HTTP 403, so the page was not read or scored (a later link check returned HTTP 200)."
+    },
+    {
+     "headline": "Serbia: explosions at the Prva Iskra munitions factory in Barič kill at least 11 (Wikipedia current events, 12/12, citing AP)",
+     "outlet": "AP",
+     "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+     "reason": "Plain wire event screened from the Wikipedia index; no claim in it was shown to be manipulated. Not opened. (link check 2026-12-14: HTTP 403)"
+    },
+    {
+     "headline": "Knesset votes 58-50 to confirm Gadi Eisenkot as prime minister of Israel (Wikipedia current events, 12/10, citing The Guardian)",
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/",
+     "reason": "Plain political event screened from the Wikipedia index; the Guardian link returned HTTP 403. Used only as hindsight for the Netanyahu item. (link check 2026-12-14: HTTP 403)"
+    },
+    {
+     "headline": "Andrew Tate charged with four counts of sexual activity with a 15-year-old girl (Wikipedia current events, 12/09, citing BBC and CNN)",
+     "outlet": "BBC News",
+     "url": "https://www.bbc.com/news/articles/c6jeqpj7zvwjo",
+     "reason": "Plain legal news screened from the Wikipedia index; no manipulated claim was found. The BBC/CNN pages were not read."
+    },
+    {
+     "headline": "Australia Post, Woolworths, NAB and Bunnings hit by cyberattacks (Wikipedia current events, 12/08-12/11)",
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+     "reason": "Plain wire/mainstream event screened from the Wikipedia index; no manipulated claim was found. Not opened. (link check 2026-12-14: HTTP 403)"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "week": 51,
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
    "status": "in_progress",
    "psyops": [],
    "gaps": [
-    "Week in progress (12/07-12/13). It is scanned after it completes; not shown on the page."
+    "Week in progress (12/14-12/20). It is scanned after it completes; not shown on the page."
    ],
    "screened_not_scored": []
   }
