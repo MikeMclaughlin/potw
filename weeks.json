@@ -1,7 +1,7 @@
 {
  "schema_version": "1.3",
  "app_version": "1.3",
- "updated": "2026-12-14T06:03:37-05:00",
+ "updated": "2026-12-21T06:05:35-05:00",
  "disclaimer": "A score is an evidence-based judgment, not a verdict. It is an estimate from the evidence found, never proof of intent.",
  "scale": {
   "min": 1,
@@ -32219,10 +32219,1001 @@
    "week": 51,
    "week_start": "2026-12-14",
    "week_end": "2026-12-20",
+   "status": "scanned",
+   "psyops": [
+    {
+     "id": "2026-51-1",
+     "status": "scored",
+     "headline": "Fact Check: NO Börsen-Zeitung Report About German Banks Restricting Cash Withdrawals Starting December 20 -- Impostor Website",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-germany-cash-withdrawal-limit-christmas-borsen-zeitung.html",
+     "published": "2026-12-16",
+     "scored_claim": "An article on boersen-zeitung.eu (published Dec. 16, 2026) and a matching German-language video on X (Dec. 17) claiming Deutsche Bank, Commerzbank and the Sparkassen were introducing a €200 daily cash withdrawal limit starting Dec. 20, backed by Germany's financial regulator BaFin, with written justification required for larger withdrawals.",
+     "selection_reason": "A freshly registered impostor news website cloning Germany's Börsen-Zeitung financial daily, paired with a fear-inducing pre-Christmas video about bank cash limits.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The article ran on boersen-zeitung.eu, an impostor domain registered Dec. 11, 2026 per Eurid WHOIS data, mimicking the real paper boersen-zeitung.de. No such story appeared on the real Börsen-Zeitung site."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories searched the real boersen-zeitung.de for the headline and found no report; no real BaFin or bank directive limiting withdrawals to €200/day existed."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Used Börsen-Zeitung's logo and financial-press layout with the headline 'Bargeldbremse zu Weihnachten: Wenn die Bank den Geldhahn zudreht' ('Cash restrictions at Christmas: When the bank turns off the tap') to pass a hoax off as mainstream financial reporting."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Omitted that the site was a five-day-old clone domain and cited no verifiable BaFin or bank notice."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Targeted pre-Christmas shopping anxiety, inflation fears, and German cultural attachment to cash, ending the video with 'just how secure is one's own money?'"
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "Paired the clone article with a produced German-voiced video posted across multiple social media accounts (including @war_footage0 on X on Dec. 17) timed days before the claimed Dec. 20 cutoff."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Registering a lookalike financial-news domain and pairing it with multi-account video distribution fits a financial-panic or destabilization/engagement operation, though no operator or sponsor was identified."
+      }
+     },
+     "target_audience": {
+      "text": "German bank customers and German-speaking social media users worried about inflation, banking stability and cash restrictions ahead of Christmas. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories' fact-check and the real boersen-zeitung.de homepage were opened directly (HTTP 200). The Eurid WHOIS lookup and X video were read through Lead Stories."
+     },
+     "mechanism": "Impostor news domain (boersen-zeitung.eu, registered Dec. 11, 2026) cloning the logo and branding of German financial daily Börsen-Zeitung, paired with a German-language voiceover video distributed across social media accounts (documented by Lead Stories).",
+     "summary": "A five-day-old clone domain mimicking German financial daily Börsen-Zeitung published a fabricated Dec. 16 story claiming major German banks would cap cash withdrawals at €200/day starting Dec. 20. The score applies to the impostor article and accompanying video.",
+     "counter_argument": "No evidence shows the hoax triggered an actual bank run or wide German mainstream pickup, and the video's wording used conditional German ('sollen einführen' / 'reportedly set to introduce'). Still, cloning a real financial daily's branding and domain to seed a banking-panic claim is a textbook fabrication.",
+     "hindsight_note": "As of 12/21/2026, the claimed Dec. 20 withdrawal limit date has passed with no such restriction imposed by Deutsche Bank, Commerzbank, the Sparkassen or BaFin.",
+     "gaps": [
+      "The archived boersen-zeitung.eu page, the Eurid WHOIS record, and the @war_footage0 X post were read through Lead Stories rather than opened live.",
+      "Total view counts across all accounts that reposted the video were not reported."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: NO Börsen-Zeitung Report About German Banks Restricting Cash Withdrawals Starting December 20 -- Impostor Website",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-germany-cash-withdrawal-limit-christmas-borsen-zeitung.html",
+       "published": "2026-12-18",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "Börsen-Zeitung",
+       "type": "Mainstream (German)",
+       "role": "primary",
+       "title": "Real Börsen-Zeitung website (boersen-zeitung.de)",
+       "url": "https://www.boersen-zeitung.de/",
+       "published": "2026-12-21",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21; confirms authentic .de domain."
+       }
+      }
+     ],
+     "factor_total": 13,
+     "score": 9
+    },
+    {
+     "id": "2026-51-2",
+     "status": "scored",
+     "headline": "Fact Check: FAKE Video of Trump Blasting Macron in G20 Speech, Saying He Has 'Zero Respect' for Him, Is Altered -- He Did NOT Name Names",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-trump-blasting-macron-in-g20-speech-saying-he-has-zero-respect-for-him-is-altered-he-did-not-name-names.html",
+     "published": "2026-12-15",
+     "scored_claim": "A viral split-screen video and X post (Dec. 15, 2026) claiming President Donald Trump singled out French President Emmanuel Macron during his Dec. 14 G20 banquet toast at Mar-a-Lago, saying he had 'absolutely no respect for Emmanuel Macron' and endorsing Marine Le Pen for the 2027 French presidency.",
+     "selection_reason": "An AI-altered deepfake piggybacking on Trump's real Dec. 14 G20 dinner remark ('a few I don't respect even in the slightest') to fabricate a direct attack on Macron and a French election endorsement.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Roll Call Factba.se video/transcript, an AFP journalist at the G20, and NBC News confirm Trump never named Macron at the Dec. 14 banquet. AFP's InVid-WeVerify detector found 'very strong evidence' of AI alteration, with distorted pronunciation ('warneded') and shifting seal text."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Directly falsified by the original Dec. 14 banquet recording/transcript (where Trump only said 'We have France') and by AFP photos showing the Macron clip was lifted from the earlier plenary session hours before dinner."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Opened with siren/bomb emojis, 'BREAKING: TRUMP FIRES BRUTAL SHOTS AT MACRON AT G20', and a fabricated verbatim 'DONALD TRUMP STATEMENT'."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Omitted that Trump named no leader in his actual toast and concealed that Macron's reaction footage came from a completely different session."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Stoked diplomatic outrage and French political polarization by injecting immigration, the 2023 Nahel Merzouk riots, Ukraine war criticism, and a 2027 Le Pen endorsement."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "AFP documented the clip rocketing across X, Facebook, Instagram and TikTok in English, French, German and other languages during the Miami G20 summit."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Likely engagement farming and/or political provocation aimed at French and transatlantic audiences; no funding source was identified."
+      }
+     },
+     "target_audience": {
+      "text": "U.S. and European political audiences—especially French voters and critics of Macron—following the Miami G20 summit. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Corroborated across Lead Stories (HTTP 200), AFP Fact Check (read via web fetch), NBC News (HTTP 200) and BBC News (HTTP 200)."
+     },
+     "mechanism": "AI-altered audio and split-screen deepfake splicing Trump's Dec. 14 G20 banquet footage with Macron plenary-session footage from hours earlier; InVid-WeVerify detected 'very strong evidence' of AI manipulation (documented by Lead Stories and AFP).",
+     "summary": "After Trump told G20 dinner guests on Dec. 14 that there were 'a few' leaders he did not respect without naming anyone, a deepfake split-screen video went viral on Dec. 15 fabricating a direct tirade against Emmanuel Macron and an endorsement of Marine Le Pen. The score applies to the deepfake video and accompanying posts.",
+     "counter_argument": "Trump genuinely said he did not respect some leaders in the room and has previously criticized Macron on migration, so some viewers may have treated the clip as plausible commentary. However, the video fabricated specific quotes, spliced unrelated footage, and carried no satire or AI label.",
+     "hindsight_note": "As of 12/21/2026, both Lead Stories (Dec. 15) and AFP Fact Check (Dec. 17) debunked the clip; no authentic recording of such remarks exists.",
+     "gaps": [
+      "AFP Fact Check returned HTTP 403 to raw curl from the box and was read via web fetch instead.",
+      "The original @jimmieX07 X post and Roll Call Factba.se Vimeo embed were read through Lead Stories and AFP rather than opened live."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: FAKE Video of Trump Blasting Macron in G20 Speech, Saying He Has 'Zero Respect' for Him, Is Altered -- He Did NOT Name Names",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-trump-blasting-macron-in-g20-speech-saying-he-has-zero-respect-for-him-is-altered-he-did-not-name-names.html",
+       "published": "2026-12-15",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "AFP Fact Check",
+       "type": "Wire / Fact-checker (International)",
+       "role": "in_window",
+       "title": "Video of Trump bashing Macron at G20 is deepfake",
+       "url": "https://factcheck.afp.com/doc.afp.com.E2QW2CQ",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-21",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "NBC News",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin's top diplomat",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+       "published": "2026-12-15",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      }
+     ],
+     "factor_total": 13,
+     "score": 9
+    },
+    {
+     "id": "2026-51-3",
+     "status": "scored",
+     "headline": "Fact Check: Vatican Did NOT Release Statement Saying 'This Will Be Your Final Christmas Upon This Earth'",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-vatican-did-not-release-a-statement-saying-this-will-be-your-final-christmas-upon-this-earth.html",
+     "published": "2026-12-17",
+     "scored_claim": "A Dec. 17, 2026 X video by @tpvsean and accompanying article on The People's Voice claiming the Vatican issued an official decree warning 'for the vast majority of the human family, this will be your final Christmas upon this earth' before a multi-month global blackout and 'essential purification'.",
+     "selection_reason": "A fabricated Holy See Press Office communiqué from serial hoax outlet The People's Voice that overlaid a real, unrelated press.vatican.va URL on video to manufacture official authority.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "No such Vatican statement exists. The forged communiqué cites a fictional 'Pope Pius XIII' while the video shows the sitting pope, Leo XIV, and the real Vatican URL displayed on screen leads to a routine Dec. 16 General Audience summary."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Directly refuted by opening the exact press.vatican.va bulletin URL shown in the video (261216a.html, HTTP 200), which covers Vatican II catechesis and solidarity with victims of the Dec. 14 earthquake in China's Gansu and Ningxia provinces."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Presented as an official 'Communiqué: Pastoral Declaration on the Coming Year of Purification' from the Holy See Press Office with a real Vatican URL visible in the corner."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Concealed the true contents of the displayed Vatican bulletin and failed to note the pope's actual name or lack of any Vatican confirmation."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Heavy pre-Christmas apocalyptic fearmongering: 'Before Billions Die in Darkness', 'Months with no power. No internet. No basic services', 'billions of us are going to be sacrificed'."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "Published across The People's Voice website and promoted via a produced video on X (@tpvsean) timed one week before Christmas."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Clickbait ad revenue and engagement for The People's Voice, a serial fabrication outlet; no external sponsor documented."
+      }
+     },
+     "target_audience": {
+      "text": "Conspiracy-oriented, survivalist and religious audiences anxious about global instability ahead of Christmas. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Both Lead Stories and the primary Holy See Press Office bulletin (press.vatican.va) opened directly (HTTP 200)."
+     },
+     "mechanism": "Fabricated Vatican communiqué published by serial hoax outlet The People's Voice with a real, unrelated Holy See Press Office URL (press.vatican.va) overlaid on video for false official authority (documented by Lead Stories and verified directly against press.vatican.va).",
+     "summary": "The People's Voice and host @tpvsean pushed a fabricated Dec. 17 Vatican 'decree' warning of a 'final Christmas' and global blackout, overlaying a real Vatican URL that actually links to Pope Leo XIV's routine Dec. 16 General Audience. The score applies to the fake communiqué and video.",
+     "counter_argument": "The internal error naming 'Pope Pius XIII' (a fictional name from TV drama 'The Young Pope') makes the fabrication easy to spot on close inspection. However, the post and headline present it straight as breaking news with a real Vatican URL on screen.",
+     "hindsight_note": "As of 12/21/2026, the Holy See Press Office bulletin at the cited URL remains the routine Dec. 16 General Audience text, with no apocalyptic decree issued.",
+     "gaps": [
+      "The @tpvsean X post and The People's Voice article were read through Lead Stories rather than opened directly."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Vatican Did NOT Release Statement Saying 'This Will Be Your Final Christmas Upon This Earth'",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-vatican-did-not-release-a-statement-saying-this-will-be-your-final-christmas-upon-this-earth.html",
+       "published": "2026-12-18",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "Holy See Press Office",
+       "type": "Official / Primary",
+       "role": "primary",
+       "title": "General Audience, 16.12.2026 (Bollettino 261216a)",
+       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/16/261216a.html",
+       "published": "2026-12-16",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21; confirms the URL shown in the hoax video is a routine General Audience bulletin."
+       }
+      }
+     ],
+     "factor_total": 13,
+     "score": 9
+    },
+    {
+     "id": "2026-51-4",
+     "status": "scored",
+     "headline": "Manipulated video falsely announces Canadian security measures targeting Indians",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E2Q29T3",
+     "published": "2026-12-14",
+     "scored_claim": "A Dec. 14, 2026 X video captioned 'BREAKING: Canada declares open season on Indians!' purporting to show Canadian National Defense Minister David McGuinty announcing tightened security checks and monitoring of Indian nationals in Ottawa.",
+     "selection_reason": "A cropped, altered clip of a cabinet minister's press conference used to manufacture an ethnic-targeting security crackdown right after Prime Minister Modi's thaw visit to Canada.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Altered manipulation of McGuinty's Dec. 11 press briefing on the CFB Wainwright military base fire inquiry; a Canadian Department of National Defense spokesperson confirmed to AFP on Dec. 17 that the video is false."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Refuted by the original Dec. 11 briefing footage (matching suit, tie, water glass and cropped shoulder of Defense Chief Gen. Jennie Carignan) and by the official Dec. 12 Carney–Modi joint statement (pm.gc.ca), which announces a lawful-mobility migration partnership and no security crackdown."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Captioned 'BREAKING: Canada declares open season on Indians!' to frame fabricated audio over official government footage as an imminent crackdown."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Cropped out Gen. Carignan, stripped the real CFB Wainwright fire context, and omitted the actual diplomatic thaw announced two days earlier."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Exploited real post-2023 Canada–India tensions to trigger fear, outrage and ethnic grievance among Indian nationals and diaspora audiences."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Spread across X, Facebook and Instagram immediately after Modi's visit, though AFP did not document a coordinated bot network."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Could serve either outrage-driven engagement or political disruption of the Canada–India rapprochement; creator unidentified."
+      }
+     },
+     "target_audience": {
+      "text": "Indian nationals in Canada, the Indo-Canadian diaspora, and Indian/Canadian audiences sensitive to bilateral tensions after Modi's visit. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "AFP Fact Check (read via web fetch) obtained an on-record denial from Canada's DND and matched the original Dec. 11 video; the official pm.gc.ca joint statement opened directly (HTTP 200)."
+     },
+     "mechanism": "Cropped and audio/video-manipulated clip of Canadian National Defense Minister David McGuinty's Dec. 11 CFB Wainwright press briefing, repurposed with fabricated remarks targeting Indian nationals (documented by AFP Canada and Canada's Department of National Defense).",
+     "summary": "Right after Indian Prime Minister Modi's Dec. 11–12 visit to Canada, a manipulated clip circulated on Dec. 14 falsely showing Canadian Defense Minister David McGuinty announcing security monitoring of Indian nationals in Ottawa. The footage was altered from an unrelated military-base fire briefing. The score applies to the manipulated clip and posts.",
+     "counter_argument": "Canada–India ties had been severely strained since 2023, which made a security-scrutiny headline superficially believable to casual viewers. However, the clip fabricated official ministerial speech from unrelated footage.",
+     "hindsight_note": "As of 12/21/2026, Canada's Department of National Defense has formally denied the clip (Dec. 17) and no such measures exist.",
+     "gaps": [
+      "AFP Fact Check returned HTTP 403 to raw curl from the box and was read via web fetch.",
+      "The X, Facebook and Instagram posts and the original YouTube briefing clip were read through AFP."
+     ],
+     "sources": [
+      {
+       "outlet": "AFP Fact Check",
+       "type": "Wire / Fact-checker (International)",
+       "role": "in_window",
+       "title": "Manipulated video falsely announces Canadian security measures targeting Indians",
+       "url": "https://factcheck.afp.com/doc.afp.com.E2Q29T3",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-21",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "Prime Minister of Canada",
+       "type": "Official / Primary",
+       "role": "primary",
+       "title": "Joint statement by Prime Minister Carney and Prime Minister Modi: Transforming Canada-India relations to strategically shape our shared future",
+       "url": "https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister",
+       "published": "2026-12-12",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-51-5",
+     "status": "scored",
+     "headline": "Did Trump give El-Sayed 24-hour ultimatum to step down or face 'constitutional confrontation'?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/trump-el-sayed-ultimatum/",
+     "published": "2026-12-16",
+     "scored_claim": "Social media posts (including a Dec. 16, 2026 X post and Facebook/Threads posts) claiming President Trump issued a statement and video giving Michigan Senator-elect Abdul El-Sayed a 24-hour ultimatum to 'STEP DOWN' or face a 'constitutional confrontation' over calling Michigan 'the capital of Arab America'.",
+     "selection_reason": "A fabricated presidential ultimatum backed by a 10-second AI-generated Trump clip with a distorted presidential seal, exploiting anti-Muslim tropes and misrepresenting constitutional separation of powers.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "No White House statement, no Truth Social archive entry, and no AP/Reuters reporting exists. The reshared 10-second video displays an AI-distorted presidential seal with the wrong shield shape/color and garbled text."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Contradicted by official archives and U.S. constitutional law: a president has no mechanism to remove a senator or senator-elect (only a two-thirds Senate vote can expel a sitting senator, per senate.gov)."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Presented as an all-caps official presidential decree ('STEP DOWN... WE WILL NOT NEGOTIATE THE SOVEREIGNTY OF THE UNITED STATES!') paired with a fake video of Trump speaking."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Omitted that the clip was AI-fabricated and that the president lacks constitutional power to force a senator-elect to step down."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Weaponized anti-Muslim and 'foreign infiltration' tropes ('NOT the Arab Republic of America', 'deep Christian historical roots') attached to El-Sayed's real Nov. 6 victory speech."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Spread across Facebook, X and Threads; Snopes noted the Dec. 16 X post came from an account previously flagged by fact-checkers for false rumors."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Partisan outrage and social-media engagement farming; original creator unidentified."
+      }
+     },
+     "target_audience": {
+      "text": "U.S. conservative and anti-immigration/anti-Muslim social media audiences angry about El-Sayed's Michigan Senate election victory. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Snopes' fact-check and the U.S. Senate expulsion reference page both opened directly (HTTP 200)."
+     },
+     "mechanism": "Fabricated verbatim presidential statement paired with a 10-second AI-generated video bearing a distorted presidential seal, circulated by a repeat-hoax X account (documented by Snopes).",
+     "summary": "A fabricated Trump statement and 10-second AI-generated clip claimed the president gave Michigan Senator-elect Abdul El-Sayed 24 hours to step down or face a 'constitutional confrontation.' No such statement exists, and a president cannot remove a senator. The score applies to the fake ultimatum and video.",
+     "counter_argument": "El-Sayed did genuinely call Michigan 'the capital of Arab America' in his Nov. 6 victory speech, which drew real partisan criticism; some readers might view the viral text as fan-fiction commentary. Still, it was presented as a genuine presidential statement with a faked video.",
+     "hindsight_note": "As of 12/21/2026, no White House ultimatum exists; Snopes noted on Dec. 18 it had requested comment from the White House and El-Sayed's representatives.",
+     "gaps": [
+      "The archived Facebook, X and Threads posts were read through Snopes rather than opened live.",
+      "The Library of Congress CRS report R46013 returned HTTP 403 to raw curl from the box; senate.gov expulsion history opened (HTTP 200)."
+     ],
+     "sources": [
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Trump give El-Sayed 24-hour ultimatum to step down or face 'constitutional confrontation'?",
+       "url": "https://www.snopes.com/fact-check/trump-el-sayed-ultimatum/",
+       "published": "2026-12-18",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "U.S. Senate",
+       "type": "Official / Primary",
+       "role": "primary",
+       "title": "About Expulsion (U.S. Senate Historical Office)",
+       "url": "https://www.senate.gov/about/powers-procedures/expulsion/036CivilWarCases1_expulsion.htm",
+       "published": "2026-12-21",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21; confirms expulsion is a Senate two-thirds power, not a presidential one."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-51-6",
+     "status": "scored",
+     "headline": "AI-manipulated video of Australian cricketer Pat Cummins misleads users online",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E2NA8KF",
+     "published": "2026-12-15",
+     "scored_claim": "An Urdu-language Facebook post (Dec. 15, 2026) and X/Instagram reposts sharing a manipulated video purporting to show Australian cricket captain Pat Cummins criticizing India's food, hygiene and arrangements for overseas IPL players.",
+     "selection_reason": "AI voice-and-lip manipulation of a real Dec. 13 Fox Cricket press conference weaponized amid fierce India–Pakistan IPL vs. PSL player-recruitment rivalry.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "AFP traced the visuals to a real 10-minute Fox Cricket YouTube press conference from Dec. 13, 2026 after Australia's Test match against New Zealand; Cummins never made the food or hygiene remarks."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Directly refuted by the original Fox Cricket and news.com.au footage, where Cummins's only IPL mention is at the 8-minute mark about Mitchell Marsh and Marco Jansen, plus visible lip distortions and altered voice."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Framed as 'India's tall claims... exposed' and 'clear evidence of the Indian administration's incompetence and mismanagement' using a celebrity athlete's hijacked likeness."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Stripped out the actual Australia–New Zealand match context and replaced Cummins's real comments with fabricated complaints."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Taps directly into India–Pakistan national and cricket rivalry at a moment of high-profile competition between the IPL and Pakistan Super League."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Circulated across Facebook, X and Instagram in Urdu and English, though AFP did not document a coordinated bot campaign."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Nationalist point-scoring and social-media engagement around IPL vs. PSL rivalry; creator unidentified."
+      }
+     },
+     "target_audience": {
+      "text": "Pakistani and South Asian cricket fans following the IPL–PSL rivalry and India–Pakistan online competition. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "AFP Pakistan's verification (read via web fetch) matched the exact Dec. 13 Fox Cricket source video and documented lip/voice distortion; the original social posts and YouTube clip were read through AFP."
+     },
+     "mechanism": "AI voice-cloning and lip-sync manipulation overlaid onto Fox Cricket's Dec. 13 post-match press conference footage of Pat Cummins (documented by AFP Pakistan).",
+     "summary": "Amid real player departures from the Indian Premier League toward Pakistan's rival league, an AI-manipulated clip spread on Dec. 15 falsely showing Australian captain Pat Cummins attacking India's food and hygiene standards. The original Dec. 13 Fox Cricket video contained no such remarks. The score applies to the manipulated clip and posts.",
+     "counter_argument": "Real IPL departures by overseas stars like Mitchell Marsh gave the rumor a topical hook, and the clip's lip-sync artifacts are visible on close inspection. Nonetheless, it used AI to put fabricated national-rivalry attacks in a real athlete's mouth.",
+     "hindsight_note": "As of 12/21/2026, AFP debunked the clip on Dec. 18 and no authentic criticism of India's facilities by Cummins has surfaced.",
+     "gaps": [
+      "AFP Fact Check returned HTTP 403 to raw curl from the box and was read via web fetch.",
+      "The Urdu Facebook post, X/Instagram reposts, and Fox Cricket YouTube video were read through AFP rather than opened directly."
+     ],
+     "sources": [
+      {
+       "outlet": "AFP Fact Check",
+       "type": "Wire / Fact-checker (International)",
+       "role": "in_window",
+       "title": "AI-manipulated video of Australian cricketer Pat Cummins misleads users online",
+       "url": "https://factcheck.afp.com/doc.afp.com.E2NA8KF",
+       "published": "2026-12-18",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-21",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-21."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-51-7",
+     "status": "scored",
+     "headline": "Video of Trump spoon-feeding Xi is AI-altered fake",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E2Y72T3",
+     "published": "2026-12-15",
+     "scored_claim": "An eight-second video circulating on X, Facebook and Instagram (first posted in Chinese on Dec. 15 and reposted in English on Dec. 16) purporting to show President Trump spoon-feeding Chinese President Xi Jinping from his own plate during the Dec. 15 G20 working lunch in Miami.",
+     "selection_reason": "An admitted AI-generated clip (99% synthetic per VeraAI) stripped of its AI disclosure and reposted in English as real footage of Trump 'embarrassing the office of the presidency'.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The earliest Chinese-language X poster (Dec. 15) repeatedly claimed credit for generating the clip with AI, and VeraAI (InVid-WeVerify) rated a still 99% likely synthetic."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Contradicted by Dec. 15 pool photos and broadcast footage of the working lunch: Trump wore a blue tie (the fake shows a red tie), and a plate suddenly materializes in Xi's hands."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "English reposts (e.g. Dec. 16) presented the synthetic video straight as real summit footage proving Trump 'continues to demean and embarrass the office of the presidency on the world stage'."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Reposters removed the original creator's explicit replies stating the clip was AI-generated."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Relies on ridicule and political embarrassment rather than acute fear or hatred."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "Spread rapidly across X, Facebook and Instagram in both Chinese and English during the Miami G20 summit."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Originally viral AI satire/entertainment, then repurposed by anti-Trump accounts for partisan engagement without disclosure."
+      }
+     },
+     "target_audience": {
+      "text": "U.S. critics of Trump's posture toward Xi Jinping and Chinese-language social media users watching the Miami G20 summit. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "AFP Fact Check (read via web fetch) documented the original creator's AI admission, the VeraAI 99% synthetic score, and the pool photo tie-color discrepancy; NPR's Dec. 15 G20 takeaways opened (HTTP 200)."
+     },
+     "mechanism": "AI-generated 8-second video (99% synthetic per VeraAI and admitted as AI by the Dec. 15 Chinese-language creator) reposted in English without disclosure as real G20 working-lunch footage (documented by AFP).",
+     "summary": "An AI-generated video showing Trump spoon-feeding Xi Jinping at the Dec. 15 G20 working lunch—admitted as AI by its Dec. 15 Chinese-language creator—was reposted in English on Dec. 16 without disclosure as real footage. Pool photos show Trump wearing a different color tie. The score applies to the undisclosed reposts.",
+     "counter_argument": "The original Chinese-language creator openly acknowledged making it with AI, so the initial post was satire rather than a covert operation. The manipulation occurred when downstream English accounts stripped that context and presented it as real.",
+     "hindsight_note": "As of 12/21/2026, AFP debunked the clip on Dec. 18; no real footage of such an interaction exists.",
+     "gaps": [
+      "AFP Fact Check returned HTTP 403 to raw curl from the box and was read via web fetch.",
+      "The Chinese-language and English X posts were read through AFP rather than opened live."
+     ],
+     "sources": [
+      {
+       "outlet": "AFP Fact Check",
+       "type": "Wire / Fact-checker (International)",
+       "role": "in_window",
+       "title": "Video of Trump spoon-feeding Xi is AI-altered fake",
+       "url": "https://factcheck.afp.com/doc.afp.com.E2Y72T3",
+       "published": "2026-12-18",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-21",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "NPR",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "Takeaways from the Trump-hosted G20 summit",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+       "published": "2026-12-15",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-51-8",
+     "status": "scored",
+     "headline": "Did Bill Gates share blog post saying enjoy 'last' Christmas 'as you know it'?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/bill-gates-last-christmas/",
+     "published": "2026-12-15",
+     "scored_claim": "A forged blog-post screenshot circulating on 4chan and shared on Threads on Dec. 15, 2026 purporting to show a Bill Gates essay ('SYSTEMS ARE REACHING BREAKING POINT') telling families to cherish Christmas because 'it will be the last one as you know it' before energy, communications and government collapse.",
+     "selection_reason": "A forged blog-post screenshot containing AI-generated apocalyptic text (100% synthetic per Pangram) impersonating Bill Gates right before Christmas.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "No such Gates blog post exists; Snopes traced the image to 4chan and Threads and ran the text through Pangram, which rated it 100% AI-generated."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Searches across Google, Bing and DuckDuckGo found zero credible news reports or authentic blog archives matching the text."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Laid out to look like an authentic bylined blog post ('By Bill Gates published on Sunday, Dec 13, 2026') to pass a hoax off as a real insider warning."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "Circulated as a standalone screenshot with no verifiable URL to Gates's real blog."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Pre-Christmas doom framing ('Cherish this holiday season as if it's your last', 'systemic shocks', energy/communications and government failure)."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Jumped from 4chan to Threads and drew multiple Snopes reader inquiries, though reach was narrower than the major G20 fakes."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Conspiracy trolling and engagement targeting a frequent conspiracy figure; creator unidentified."
+      }
+     },
+     "target_audience": {
+      "text": "Conspiracy-minded and survivalist audiences predisposed to believe elites are signaling an imminent collapse. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Snopes' fact-check opened directly (HTTP 200); the 4chan/Threads posts and Pangram AI check were read through Snopes."
+     },
+     "mechanism": "Forged blog-post screenshot containing AI-generated text (rated 100% synthetic by Pangram), seeded on 4chan and reposted to Threads without a source link (documented by Snopes).",
+     "summary": "A forged screenshot purporting to show a Bill Gates blog post warning of the 'last Christmas as you know it' before systemic collapse spread from 4chan to Threads on Dec. 15. Snopes found no such post and Pangram rated the text 100% AI-generated. The score applies to the fake screenshot and posts.",
+     "counter_argument": "The text's stilted, generic apocalyptic prose and lack of a source link gave away its artificial origin to skeptical readers. Still, it impersonated a real public figure's blog format to trigger holiday panic.",
+     "hindsight_note": "As of 12/21/2026, no such blog post has appeared on Gates's official channels.",
+     "gaps": [
+      "The 4chan thread and archived Threads post were read through Snopes rather than opened live.",
+      "Snopes's Pangram AI-detector run was not independently repeated."
+     ],
+     "sources": [
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Bill Gates share blog post saying enjoy 'last' Christmas 'as you know it'?",
+       "url": "https://www.snopes.com/fact-check/bill-gates-last-christmas/",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-51-9",
+     "status": "scored",
+     "headline": "Fact-checking Trump's veto memo on Epstein records bill",
+     "outlet": "PolitiFact",
+     "url": "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/",
+     "published": "2026-12-16",
+     "scored_claim": "President Donald Trump's Dec. 16, 2026 veto message rejecting the Epstein Files Transparency Act II, which called the bill 'an unconstitutional, anti-victim, and anti-witness disaster' and a 'diversion by the Democrats', claimed it would force disclosure of sensitive victim info over victims' objections, and asserted he had been 'fully exonerated'.",
+     "selection_reason": "A major official presidential veto memo—overridden the next day by 415-5 in the House and 98-1 in the Senate—containing documented omissions and partisan mischaracterizations of the bill's text.",
+     "factors": {
+      "sourcing": {
+       "score": 0,
+       "label": "documented",
+       "note": "Official, on-the-record presidential veto message sent to the House of Representatives on Dec. 16, 2026; not anonymous or fabricated."
+      },
+      "verifiability": {
+       "score": 1,
+       "label": "disputed",
+       "note": "Mixed: the bill does let state officials sue for unredacted records without victim consent (a concern cited in a post-override victim lawsuit), but it preserves public redactions and court sealing, Trump was never charged rather than 'exonerated', and calling a 415-5 / 98-1 bill a 'Democratic diversion' contradicts the bipartisan vote."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Labeled the bipartisan bill an 'anti-victim, and anti-witness disaster' and a 'diversion by the Democrats', and vowed to 'VETO again and again' even though an overridden bill becomes law."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Omitted the bill's public-redaction and court-sealing protections, survivor participation in drafting (cited on the House floor by Rep. Jamie Raskin), and overwhelming Republican support."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Invoked harm to abuse victims and accused lawmakers of being 'petrified' of being 'wrongly accused of aiding and abetting Epstein' to justify blocking further file releases."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Official presidential veto message widely reported across U.S. media ahead of the Dec. 17 congressional override votes."
+      },
+      "incentive": {
+       "score": 2,
+       "label": "documented",
+       "note": "Direct political self-interest in blocking mandatory disclosure of additional DOJ Epstein records in which Trump's name appears."
+      }
+     },
+     "target_audience": {
+      "text": "Congressional Republicans weighing an override vote and Trump supporters inclined to view further Epstein-file disclosures as a partisan attack. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "PolitiFact (read via web fetch), official House Roll Call 379 (clerk.house.gov, HTTP 200), and NBC News (HTTP 200) corroborated the bill, veto claims and override votes."
+     },
+     "mechanism": "Official political framing and selective omission in a presidential veto message—characterizing an overwhelmingly bipartisan disclosure law as a partisan 'diversion' and omitting its public-redaction safeguards (documented by PolitiFact and House Roll Call 379).",
+     "summary": "In his Dec. 16 veto memo rejecting the Epstein Files Transparency Act II, President Trump framed the bill as a partisan Democratic 'diversion' that would force disclosure of sensitive victim details, omitting its public-redaction safeguards and overwhelming Republican support. Congress overrode the veto 415-5 (House) and 98-1 (Senate) on Dec. 17. The score applies to the veto memo's framing.",
+     "counter_argument": "A group of Epstein victims did file a lawsuit after the override seeking a special master to review new releases for identifying details, showing the victim-privacy concern was not wholly invented—which is why verifiability is scored 1 (disputed) rather than 2.",
+     "hindsight_note": "On Dec. 17, 2026, Congress overrode the veto (415-5 House, 98-1 Senate), enacting the bill into law; a group of victims subsequently sued for a special master to review releases (per PolitiFact citing The New York Times).",
+     "gaps": [
+      "PolitiFact returned HTTP 403 to raw curl from the box and was read via web fetch.",
+      "The full text of the White House veto message and the victims' post-override court filing were read through PolitiFact rather than opened directly."
+     ],
+     "sources": [
+      {
+       "outlet": "PolitiFact",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact-checking Trump's veto memo on Epstein records bill",
+       "url": "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-21",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "Office of the Clerk, U.S. House of Representatives",
+       "type": "Official / Primary",
+       "role": "primary",
+       "title": "Final Vote Results for Roll Call 379 (Epstein Files Transparency Act II veto override)",
+       "url": "https://clerk.house.gov/evs/2026/roll379",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "NBC News",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+       "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-51-10",
+     "status": "scored",
+     "headline": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+     "published": "2026-12-17",
+     "scored_claim": "Commerce Secretary Howard Lutnick's repeated Dec. 17, 2026 Senate Banking Committee testimony asserting that Nvidia placing suspected chip-smuggler Megaspeed on an internal June 2025 'no-sale' list was 'the same' as placing it on the Commerce Department's Entity List ('It has the exact same effect. There is no difference').",
+     "selection_reason": "Repeated, on-the-record cabinet testimony equating a private company's internal policy with federal national-security export-control sanctions to defend an 11-month enforcement delay.",
+     "factors": {
+      "sourcing": {
+       "score": 0,
+       "label": "documented",
+       "note": "Direct, on-the-record testimony before the Senate Banking, Housing and Urban Affairs Committee on Dec. 17, 2026; not anonymous or fabricated."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Refuted by federal export-control law (the BIS Entity List legally bars all exporters without a federal license, whereas a private no-sell list is nonpublic and nonenforceable) and by reporting cited by FactCheck.org that a Megaspeed subsidiary kept receiving Nvidia chips for months after June 2025."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Repeatedly told multiple senators there was 'no difference', 'the exact same effect', and 'the same criminal and civil liability' despite bipartisan pushback from Chair Tim Scott, Sen. Mark Warner and Sen. John Kennedy."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Omitted that a private corporate list applies only to one company, carries no federal licensing requirement, and failed to prevent a Megaspeed subsidiary from continuing to receive chips."
+      },
+      "emotional": {
+       "score": 0,
+       "label": "documented",
+       "note": "Technical and legalistic deflection rather than fear, outrage or tribal-identity hooks."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Repeated across multiple senator exchanges in a widely covered televised hearing, though not a coordinated social-media campaign."
+      },
+      "incentive": {
+       "score": 2,
+       "label": "documented",
+       "note": "Clear self-interest: Lutnick was defending his own department's delay in listing Megaspeed (investigated since late 2024, added to the Entity List only in November 2026) amid scrutiny of his relationship with Nvidia CEO Jensen Huang."
+      }
+     },
+     "target_audience": {
+      "text": "Senate Banking Committee lawmakers, financial markets, and voters following the Nvidia/China chip-smuggling scrutiny. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Corroborated across FactCheck.org (HTTP 200), PolitiFact (read via web fetch) and CNBC (HTTP 200)."
+     },
+     "mechanism": "Official legalistic conflation in sworn congressional testimony—equating an internal corporate no-sell list with the federal Bureau of Industry and Security Entity List to deflect bipartisan criticism of an 11-month enforcement delay (documented by FactCheck.org, PolitiFact and CNBC).",
+     "summary": "During a Dec. 17 Senate Banking Committee hearing, Commerce Secretary Howard Lutnick repeatedly testified that Nvidia's internal June 2025 'no-sale' list had the 'exact same effect' as the federal Entity List. Senators of both parties and legal experts rejected that claim, noting a Megaspeed subsidiary reportedly kept receiving Nvidia chips for months afterward. The score applies to Lutnick's testimony.",
+     "counter_argument": "Lutnick argued that 'Know Your Customer' rules still obligate exporters not to sell to red-flagged buyers, giving him a narrow regulatory talking point. Still, equating a private internal policy with a binding federal Entity List designation omits the legal and practical gap.",
+     "hindsight_note": "As of 12/21/2026, both FactCheck.org (Dec. 18) and PolitiFact (Dec. 17) rated the equivalence misleading; no retraction from Lutnick was found.",
+     "gaps": [
+      "PolitiFact returned HTTP 403 to raw curl from the box and was read via web fetch.",
+      "The full Senate Banking Committee transcript was read through FactCheck.org, PolitiFact and CNBC rather than from a Senate.gov transcript."
+     ],
+     "sources": [
+      {
+       "outlet": "FactCheck.org",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+       "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+       "published": "2026-12-18",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "PolitiFact",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact-checking Howard Lutnick testimony: Nvidia's 'no-sell' list is not the same as US export rules",
+       "url": "https://politifact.com/factchecks/2026/dec/17/howard-lutnick/nvidia-chips-export-controls-entity-no-sell-list/",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-21",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-21."
+       }
+      },
+      {
+       "outlet": "CNBC",
+       "type": "Mainstream (US)",
+       "role": "in_window",
+       "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+       "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+       "published": "2026-12-17",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-21",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-21."
+       }
+      }
+     ],
+     "factor_total": 9,
+     "score": 7
+    }
+   ],
+   "gaps": [
+    "Screening used Wikipedia 'Portal:Current events' daily pages for 12/14-12/20/2026, Lead Stories, Snopes, PolitiFact, FactCheck.org and AFP Fact Check, corroborated with opened primary/mainstream sources including the Holy See Press Office (press.vatican.va), Prime Minister of Canada (pm.gc.ca), Office of the Clerk of the U.S. House (clerk.house.gov), U.S. Senate Historical Office (senate.gov), Börsen-Zeitung (boersen-zeitung.de), NBC News, NPR, BBC News and CNBC.",
+    "AFP Fact Check and PolitiFact returned HTTP 403 to raw curl from the box (bot protection) and were opened and read in full via web fetch; every HTTP 403 is logged in link_check.",
+    "Social media posts on X, Facebook, Instagram, Threads, TikTok and 4chan were read through fact-checker archives and descriptions rather than opened live; third-party AI-detector results (InVid-WeVerify, VeraAI, Pangram) were reported as documented by AFP and Snopes and not independently re-run.",
+    "Several fact-checks published during 12/14-12/20 checked claims that originated before 12/14 (e.g., Dallas Christmas permit Dec. 10, Marco Rubio's Cuba energy claim Dec. 9, U.S. Marine holding Russian flag ahead of G20 Dec. 13) or lacked a confirmed in-window origin date (Blue Cross Blue Shield COVID copypasta, El-Sayed/Whitmer alcohol-bacon ban) and were placed in screened_not_scored.",
+    "Major wire news events from the Wikipedia 12/14-12/20 pages (G20 India-US trade deal, Russia-Ukraine 500-POW exchange, Strait of Hormuz tanker attacks, UNIFIL withdrawal plan, China Gansu/Ningxia earthquake) were screened but not scored because no manipulated claim was documented in them.",
+    "Hindsight notes cover only what was found through 12/21/2026; later outcomes were not researched."
+   ],
+   "screened_not_scored": [
+    {
+     "headline": "Fact Check: Dallas Did NOT Pass Law Requiring Permit To Celebrate Christmas At Home -- Rule Covers 'Emergency Traffic Regulation' Events",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-dallas-government-did-not-pass-law-requiring-permit-to-celebrate-christmas-at-home.html",
+     "reason": "Opened (HTTP 200), published 12/14, but the X post it checks (@SholdonDaniels) is dated 12/10 (week 50); not scored in week 51."
+    },
+    {
+     "headline": "Available data doesn't support Marco Rubio's claim that 80% of Cuba's energy comes from US",
+     "outlet": "PolitiFact",
+     "url": "https://politifact.com/factchecks/2026/dec/16/marco-rubio/available-data-doesnt-support-marco-rubios-claim-that-80-of-cubas-energy-comes-from-us/",
+     "reason": "Read via web fetch, published 12/16, but Rubio's press-conference statement was made on 12/09 (week 50); not scored in week 51."
+    },
+    {
+     "headline": "US Marine held Russian flag ahead of G20 summit. Is it 'unprecedented'?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/us-marine-russian-flag-g20-summit/",
+     "reason": "Opened (HTTP 200), published 12/15, rated Mixture; Lavrov's arrival footage and early claims began 12/13 (week 50) and the week's cap of 10 scored stories was filled by fully in-window fabrications and official claims."
+    },
+    {
+     "headline": "Alleged Blue Cross Blue Shield warning about new 'deadly' COVID variant is a hoax",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/blue-cross-blue-shield-new-covid-19-variant/",
+     "reason": "Opened (HTTP 200), published 12/14, but the article describes a recycled multi-year Facebook copypasta with no confirmed 12/14-12/20 origin date; not scored here."
+    },
+    {
+     "headline": "Did El-Sayed and Whitmer announce alcohol, bacon ban for Michigan?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/el-sayed-ban-alcohol-bacon-michigan/",
+     "reason": "Opened (HTTP 200), published 12/15, but Snopes did not give a specific in-window posting date for the Substack/social posts, and the 10-story per-run cap was reached with better-dated items."
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "week": 52,
+   "week_start": "2026-12-21",
+   "week_end": "2026-12-27",
    "status": "in_progress",
    "psyops": [],
    "gaps": [
-    "Week in progress (12/14-12/20). It is scanned after it completes; not shown on the page."
+    "Week in progress (12/21-12/27). It is scanned after it completes; not shown on the page."
    ],
    "screened_not_scored": []
   }
