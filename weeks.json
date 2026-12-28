@@ -1,7 +1,7 @@
 {
  "schema_version": "1.3",
  "app_version": "1.3",
- "updated": "2026-12-21T06:05:35-05:00",
+ "updated": "2026-12-28T05:59:53-05:00",
  "disclaimer": "A score is an evidence-based judgment, not a verdict. It is an estimate from the evidence found, never proof of intent.",
  "scale": {
   "min": 1,
@@ -33210,10 +33210,1183 @@
    "week": 52,
    "week_start": "2026-12-21",
    "week_end": "2026-12-27",
+   "status": "scanned",
+   "psyops": [
+    {
+     "id": "2026-52-1",
+     "status": "scored",
+     "headline": "Fact Check: FAKE Fedorov Interview About Zelensky's Net Worth NOT Published by BBC, Kyiv Independent -- Fake Video, Impostor Site",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fedorov-zelensky-net-worth-30-billion.html",
+     "published": "2026-12-21",
+     "scored_claim": "An article on kyivindependent.eu dated Dec. 21, 2026, 'Interview: Fedorov on corruption in Ukraine and Zelensky's net worth', and a video using the BBC logo shared on X (e.g. @_magical_nature, Dec. 22), claiming former Ukrainian Defense Minister Mykhailo Fedorov told the Kyiv Independent that Zelensky's net worth is around $30 billion and that up to 40% of aid to Ukraine may have been stolen.",
+     "selection_reason": "An impostor domain cloning the Kyiv Independent, paired with a BBC-branded voiceover video, to push a corruption claim about Ukraine's president.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The article ran on kyivindependent.eu, not the real kyivindependent.com; Eurid WHOIS data cited by Lead Stories shows the .eu domain was registered Dec. 11, 2026. The Kyiv Independent's assistant editor told Lead Stories it had not published the story, and the BBC Press Office said the video was fake."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Searches of the BBC site and of kyivindependent.com found no such interview (Lead Stories). I opened the archived impostor article, which presents a Q&A in which 'Fedorov' puts Zelensky's net worth at 'approximately $30 billion' and says 'up to 40 percent' of aid could have been diverted, with no documents shown."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Presented as an 'exclusive interview with the Kyiv Independent' bylined to a named reporter, with the video carrying BBC branding."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The impostor page and video did not disclose that the domain was a days-old clone or that neither outlet published the interview."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Corruption and stolen-aid allegations aimed at Ukraine's president; the video voiceover frames it as Fedorov's 'moral right' to raise it."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "The article was paired with a BBC-branded video posted to multiple social accounts; an AI detector (Hiya in InVid) indicated the voiceover was 'Voice cloning' (Lead Stories)."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The Kyiv Independent said it has previously been targeted by similar Russian disinformation campaigns; no operator of this clone was identified."
+      }
+     },
+     "target_audience": {
+      "text": "English-speaking audiences skeptical of aid to Ukraine, and social media users who trust BBC or Kyiv Independent branding. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories (HTTP 200) and the Wayback copy of the impostor kyivindependent.eu article (HTTP 200) were opened; the Kyiv Independent and BBC statements were read through Lead Stories."
+     },
+     "mechanism": "Impostor news domain (kyivindependent.eu, registered Dec. 11, 2026) cloning the Kyiv Independent, paired with a BBC-branded video whose voiceover an AI detector flagged as voice cloning (documented by Lead Stories, the Kyiv Independent and the BBC).",
+     "summary": "A clone of the Kyiv Independent published a fabricated Dec. 21 'interview' in which former defense minister Fedorov supposedly valued Zelensky at about $30 billion and said up to 40% of aid may have been stolen, and a BBC-branded video spread the claim. Both outlets denied publishing it. The score applies to the impostor article and video.",
+     "counter_argument": "Fedorov was in fact dismissed as defense minister in July 2026 and corruption in Ukraine is a real subject of debate, which makes an 'interview' with him plausible. But the interview itself was published by neither outlet it was attributed to.",
+     "hindsight_note": "As of 12/28/2026, the Kyiv Independent and the BBC had both said the story and video were not theirs (statements added to Lead Stories on 12/22).",
+     "gaps": [
+      "The X posts, the BBC-branded video and the Eurid WHOIS record were read through Lead Stories rather than opened live.",
+      "The AI voice-clone result was reported by Lead Stories and not re-run."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: FAKE Fedorov Interview About Zelensky's Net Worth NOT Published by BBC, Kyiv Independent -- Fake Video, Impostor Site",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fedorov-zelensky-net-worth-30-billion.html",
+       "published": "2026-12-22",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      },
+      {
+       "outlet": "Wayback Machine (kyivindependent.eu)",
+       "type": "Archive copy of impostor site",
+       "role": "primary",
+       "title": "Interview: Fedorov on corruption in Ukraine and Zelensky's net worth (archived impostor article)",
+       "url": "http://web.archive.org/web/20261222084057/https://kyivindependent.eu/politics/interview-fedorov-on-corruption-in-ukraine-and-zelenskys-net-worth/",
+       "published": "2026-12-21",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      },
+      {
+       "outlet": "The Kyiv Independent",
+       "type": "Independent (Ukraine)",
+       "role": "primary",
+       "title": "Real Kyiv Independent website (kyivindependent.com)",
+       "url": "https://kyivindependent.com/",
+       "published": "2026-12-28",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-52-2",
+     "status": "scored",
+     "headline": "Fact Check: NO Newsmax Report About German Children Circumcised And Converted To Islam Without Parental Consent -- Fake Site, Video",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-newsmax-german-chldren-circumcised.html",
+     "published": "2026-12-22",
+     "scored_claim": "An article on thenewsmax.us dated Dec. 22, 2026, 'Outrage Erupts Over Alleged Hamburg Kindergarten Circumcision, Forced Conversion Claims', and a Newsmax-branded video posted on X (e.g. @GMCNews24, Dec. 23), claiming several German boys at a Hamburg kindergarten were circumcised without parental consent and tricked into converting to Islam, citing NDR.",
+     "selection_reason": "A lookalike Newsmax domain registered the day before, plus a branded video with a cloned-sounding voiceover, pushing an anti-migration story before Christmas.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The article was on thenewsmax.us, not newsmax.com. The archived WHOIS record shows thenewsmax.us was registered 2026-12-22. Lead Stories found no such story on Newsmax and no matching NDR report."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "I opened the archived impostor article, which attributes the claim to 'a story first reported by NDR.de' without linking it; Lead Stories' search of NDR found no matching report as of Dec. 23."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The impostor page used the Newsmax name and layout, and the video used Newsmax's logo; the video ends 'Merry Christmas, Germany.'"
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Nothing on the page indicated it was not Newsmax, and the cited NDR report could not be found."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "The story ties the alleged incident to Chancellor Merz's migration policy and the holiday season, appealing to anti-Muslim and anti-migration outrage."
+      },
+      "amplification": {
+       "score": 2,
+       "label": "documented",
+       "note": "The video was posted to multiple social media accounts; an AI detector (Hiya in InVid) determined the voiceover was 'Voice cloning' (Lead Stories)."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The archived WHOIS lists a Dallas, Texas registrant, but no operator or sponsor of the campaign was established."
+      }
+     },
+     "target_audience": {
+      "text": "German and English-speaking audiences hostile to migration and Islam, reached through Newsmax branding. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories (HTTP 200), the Wayback copy of the impostor article (HTTP 200) and the archived WHOIS record (HTTP 200) were opened."
+     },
+     "mechanism": "Impostor domain thenewsmax.us (registered Dec. 22, 2026) copying Newsmax branding, paired with a Newsmax-branded video whose voiceover an AI detector flagged as voice cloning (documented by Lead Stories and the archived WHOIS record).",
+     "summary": "A domain registered Dec. 22 that copied Newsmax published a story claiming boys at a Hamburg kindergarten were circumcised without consent and converted to Islam, and a Newsmax-branded video spread it. Newsmax did not publish it and the cited NDR report was not found. The score applies to the impostor article and video.",
+     "counter_argument": "The article hedges with 'alleged' and 'reportedly', so a reader might treat it as unconfirmed. It still presents the claim under a real outlet's brand on a one-day-old lookalike domain.",
+     "hindsight_note": "As of 12/28/2026, Lead Stories had asked Newsmax for comment and said it would update if a reply arrived; no correction from the impostor site was found.",
+     "gaps": [
+      "The X video and Newsmax's and NDR's search pages were read through Lead Stories.",
+      "The live newsmax.com homepage did not respond to curl from the box.",
+      "Lead Stories says the article appeared December 23, while the archived article's own dateline reads Tuesday, 22 December 2026; the earlier date is used."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: NO Newsmax Report About German Children Circumcised And Converted To Islam Without Parental Consent -- Fake Site, Video",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-newsmax-german-chldren-circumcised.html",
+       "published": "2026-12-23",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      },
+      {
+       "outlet": "Wayback Machine (thenewsmax.us)",
+       "type": "Archive copy of impostor site",
+       "role": "primary",
+       "title": "Outrage Erupts Over Alleged Hamburg Kindergarten Circumcision, Forced Conversion Claims (archived impostor article)",
+       "url": "https://web.archive.org/web/20261223153300/https://thenewsmax.us/world/globaltalk/hamburg-kindergarten-circumcision-forced-conversion-claims/",
+       "published": "2026-12-22",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      },
+      {
+       "outlet": "Wayback Machine (whois.com)",
+       "type": "Archive copy of WHOIS record",
+       "role": "primary",
+       "title": "Whois thenewsmax.us",
+       "url": "https://web.archive.org/web/20261223163355/https://www.whois.com/whois/thenewsmax.us",
+       "published": "2026-12-23",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 13,
+     "score": 9
+    },
+    {
+     "id": "2026-52-3",
+     "status": "scored",
+     "headline": "Fact Check: NO Evidence for Story About 3 Ukrainian Soldiers Detained in Jordan Over Shooting -- Article Was in Sponsored Section of Ahram Online, Now Taken Down",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-for-story-about-3-ukrainian-soldiers-detained-in-jordan-over-shooting-article-was-in-sponsored-section-of-ahram-online-now-taken-down.html",
+     "published": "2026-12-22",
+     "scored_claim": "An article published on English Ahram Online on Dec. 22, 2026, and an X post by @Infighting_x on Dec. 23, claiming three Ukrainian servicemen were detained in Jordan on suspicion of killing six civilians, including minors, near Azraq on Dec. 21.",
+     "selection_reason": "A story placed in the sponsored section of a major Egyptian outlet, then cited on X with an AI-watermarked video, alleging Ukrainian soldiers killed women and children.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories found the article marked as sponsored content on Ahram Online's site search, with an 'Also In Sponsored' label; it cited Jordan's Public Security Directorate without linking a statement, and cited a Roya News report that Lead Stories could not find on Roya News."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories found no AP, Al Jazeera or Arabic-language established reports confirming the case, and shortened video carried a SynthID watermark indicating OpenAI generation. Jordanian and Ukrainian officials had not responded by publication."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The X post called it 'A shocking development in Jordan' and the article said investigators believed the motive was 'ethnoreligious hatred'."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The sponsored label was absent from the article page itself, so readers could take paid content for news reporting."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "The claim involves the deaths of women and children and an alleged hate motive, aimed at outrage toward Ukrainian servicemen."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "The article was used as the cited source in an X thread with a video; Lead Stories did not document a coordinated network."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Who paid for or placed the sponsored article was not identified."
+      }
+     },
+     "target_audience": {
+      "text": "Arabic- and English-speaking audiences in the Middle East, and audiences hostile to Ukraine. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "Lead Stories was opened (HTTP 200). The archived Ahram article returned a Cloudflare challenge (HTTP 403), and the story was later deleted, so the article text was read only through Lead Stories."
+     },
+     "mechanism": "Sponsored content on a mainstream news site presented without a visible sponsored label on the article page, amplified by an X post with a video carrying an AI watermark (documented by Lead Stories).",
+     "summary": "An article in Ahram Online's sponsored section claimed three Ukrainian soldiers were detained in Jordan over a shooting that killed six civilians, including children, and an X post cited it. No established outlet confirmed the case, and the article was later removed. The score applies to the sponsored article and the X post.",
+     "counter_argument": "The article did appear on Ahram Online and cited official bodies, which gives it a veneer of legitimacy, and officials had not denied it by publication. But it was labeled sponsored, its cited Roya News report was not found, and no independent reporting confirmed the case.",
+     "hindsight_note": "As of 12/28/2026, Lead Stories reported the article had been deleted from Ahram Online after it contacted the outlet; no official Jordanian confirmation was reported.",
+     "gaps": [
+      "The Ahram Online article, the X post and video, and officials' non-responses were read through Lead Stories.",
+      "Whether the sponsored placement was paid by an outside party is unknown."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: NO Evidence for Story About 3 Ukrainian Soldiers Detained in Jordan Over Shooting -- Article Was in Sponsored Section of Ahram Online, Now Taken Down",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-for-story-about-3-ukrainian-soldiers-detained-in-jordan-over-shooting-article-was-in-sponsored-section-of-ahram-online-now-taken-down.html",
+       "published": "2026-12-23",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-52-4",
+     "status": "scored",
+     "headline": "Old Covid quarantine video falsely linked to MERS cases in China",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E3CB39F",
+     "published": "2026-12-23",
+     "scored_claim": "A Dec. 23, 2026 X post claiming 'the MERS virus has fully broken out in a city in Northwest China' and that authorities still claim it has not spread, illustrated with a 15-second video of people in protective suits.",
+     "selection_reason": "Old pandemic footage recycled to claim a hidden MERS outbreak after China reported three MERS cases.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The clip dates to April 16, 2022: AFP traced it to a Douyin video from that day, and the footage carries a camera timestamp '2022/04/16'."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "AFP identified the location as a village party service center in Jinhua, Zhejiang, matching an April 18, 2022 report on Covid-19 quarantine transfers. WHO said on Dec. 21 that three MERS cases, including one death, had been reported in Urumqi and no new cases had since been detected."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The post says the virus 'has fully broken out' and implies authorities are concealing it."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The post omits that the footage is from a 2022 Covid quarantine operation in eastern China, far from Xinjiang."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Outbreak imagery and a cover-up implication play on fear after the Covid pandemic."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Shared on X with similar claims in Chinese, Japanese, Hindi, Indonesian and Vietnamese (AFP)."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The original poster and motive were not identified."
+      }
+     },
+     "target_audience": {
+      "text": "Chinese-speaking and other Asian social media users worried about disease outbreaks and distrustful of Chinese authorities. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "AFP Fact Check was read via web fetch (curl returned HTTP 403). The 2022 Douyin original and WHO statement were read through AFP."
+     },
+     "mechanism": "Recycling of April 2022 Covid-19 quarantine footage from Jinhua, Zhejiang, presented as a current MERS outbreak in northwest China (documented by AFP).",
+     "summary": "After China reported three MERS cases, a Dec. 23 X post used 2022 Covid quarantine footage to claim a MERS outbreak had fully broken out in northwest China. The score applies to the post and similar shares.",
+     "counter_argument": "Three real MERS cases had been reported, and the infection source was undetermined, so concern was not baseless. The video, however, was unrelated and four years old.",
+     "hindsight_note": "As of 12/28/2026, WHO had reported no new MERS cases in China beyond the three; no later update was researched.",
+     "gaps": [
+      "AFP returned HTTP 403 to curl and was read via web fetch.",
+      "The X post and the 2022 original were not opened directly."
+     ],
+     "sources": [
+      {
+       "outlet": "AFP Fact Check",
+       "type": "Wire / Fact-checker (International)",
+       "role": "in_window",
+       "title": "Old Covid quarantine video falsely linked to MERS cases in China",
+       "url": "https://factcheck.afp.com/doc.afp.com.E3CB39F",
+       "published": "2026-12-25",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-28",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 12,
+     "score": 9
+    },
+    {
+     "id": "2026-52-5",
+     "status": "scored",
+     "headline": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
+     "published": "2026-12-23",
+     "scored_claim": "A screenshot of a supposed Trump Truth Social post, shared on X by @Thallorien on Dec. 23, 2026, in which Trump purportedly says Christmas celebrates 'the death of Jesus Christ' and 'nobody has ever sacrificed more for Christianity than I have. Jesus died once. I have been persecuted EVERY SINGLE DAY for YEARS.'",
+     "selection_reason": "A fabricated screenshot of a presidential post, timed for Christmas, built to provoke religious outrage.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories and Snopes found no record of the post on Trump's Truth Social account or the Trump's Truth archive."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Snopes noted the screenshot lacks the timestamp Truth Social posts typically show, and found only similar posts or debunks in search results."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The fabricated text has Trump saying Christmas celebrates Jesus's death and 'MY CROSS will be gold', and the X post calls it 'sacrilegious'."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "The screenshot presents itself as an authentic Truth Social post without any sign it was fabricated."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "It targets Christian religious feeling at Christmas and invites outrage at the president."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Snopes said the screenshot circulated in the days before Christmas on several platforms; the original creator was unclear."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The motive of the creator is unknown."
+      }
+     },
+     "target_audience": {
+      "text": "Christians and Trump critics on social media in the days before Christmas. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "Lead Stories and Snopes were both opened (HTTP 200) and independently found no such post."
+     },
+     "mechanism": "Fabricated screenshot of a Truth Social post attributed to Trump (documented by Lead Stories and Snopes).",
+     "summary": "A fake screenshot circulating from Dec. 23 showed Trump supposedly writing that Christmas celebrates Jesus's death and that nobody has sacrificed more for Christianity than he has. No such post exists. The score applies to the screenshot and posts sharing it.",
+     "counter_argument": "Trump frequently posts in a boastful style, which makes a fabricated post easier to believe. The missing timestamp and the absence from archives show this one was not his.",
+     "hindsight_note": "As of 12/28/2026, no authentic Trump post with this text had been reported by Lead Stories or Snopes.",
+     "gaps": [
+      "The X post and Truth Social searches were read through Lead Stories and Snopes.",
+      "The Wayback copy of the X post returned HTTP 404."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
+       "published": "2026-12-24",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      },
+      {
+       "outlet": "Snopes",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
+       "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
+       "published": "2026-12-24",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-52-6",
+     "status": "scored",
+     "headline": "Fact Check: Trump Did NOT Say He Saw Document With 'Most Devastating Evidence In American History' Of Rigged Elections",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-about-a-document-containing-the-most-devastating-evidence-that-the-2026-midterm-elections-were-rigged.html",
+     "published": "2026-12-21",
+     "scored_claim": "An Instagram post by @zekeskyofficial on Dec. 21, 2026, presenting text as Trump's: 'I have seen a document containing the most devastating evidence in American history. It will be released in TWO WEEKS... If it doesn't come out, that's proof they STOLE IT! If it does come out, that's proof we were right!'",
+     "selection_reason": "A fabricated Trump post about election fraud, riding on his real Dec. 20 posts about a classified election report.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Lead Stories found no record of the text on Trump's Truth Social account or the Trump's Truth archive as of Dec. 22."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Trump's two real Dec. 20 posts about an election report contain no claim about 'most devastating evidence in American history' (Lead Stories)."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Written in Trump's voice with 'WELL, FOLKS, WE HAVE THE PROOF!!! The ELECTIONS ARE RIGGED!!!'"
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "The post imitates a Trump statement without indicating it is fabricated, while echoing real posts from the day before."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "It frames any outcome as proof of fraud, an unfalsifiable appeal to distrust of elections."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Posted on Instagram; Lead Stories found no established news reports of the claim."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Whether the post was meant as parody or deception, and by whom, is not established."
+      }
+     },
+     "target_audience": {
+      "text": "Trump supporters and voters primed by claims that the 2026 midterms were rigged. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "Lead Stories was opened (HTTP 200). The Instagram post and Trump's real posts were read through Lead Stories."
+     },
+     "mechanism": "Fabricated social media post written in Trump's voice and attributed to him (documented by Lead Stories).",
+     "summary": "An Instagram post on Dec. 21 presented fabricated text in which Trump claims to have seen the 'most devastating evidence in American history' of rigged elections. Trump's real Dec. 20 posts did not say this. The score applies to the fabricated post.",
+     "counter_argument": "Trump did post on Dec. 20 that 'Our Elections are rigged', so the fake post matches his stated position, and it could be read as parody. It still attributes words to him that he did not post.",
+     "hindsight_note": "As of 12/28/2026, no authentic Trump post with this text was reported by Lead Stories.",
+     "gaps": [
+      "The Instagram post and Truth Social posts were read through Lead Stories."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: Trump Did NOT Say He Saw Document With 'Most Devastating Evidence In American History' Of Rigged Elections",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-about-a-document-containing-the-most-devastating-evidence-that-the-2026-midterm-elections-were-rigged.html",
+       "published": "2026-12-22",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-52-7",
+     "status": "scored",
+     "headline": "AI-generated video of Sheikh Hasina's arrival misleads online",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E3C93WT",
+     "published": "2026-12-21",
+     "scored_claim": "A video uploaded by the Facebook page 'Sesh tv' on Dec. 21, 2026, and reshared on Dec. 22 with the caption 'Finally our leader Sheikh Hasina returned to her homeland with love and prayers', purporting to show the exiled former prime minister speaking to reporters on her arrival in Bangladesh.",
+     "selection_reason": "An AI-generated video staging the return of an exiled, death-sentenced leader amid deadly political clashes.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The higher-resolution version was labelled 'AI content' by the page that uploaded it, and Google's SynthID detector found a watermark indicating Google AI tools (AFP)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Editors at Somoy TV, ATN Bangla and Jamuna TV, whose microphone logos appear in the clip, told AFP they sent no reporter and published no such report; there were no official reports of Hasina's return as of Dec. 27."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Shows microphones of real Bangladeshi broadcasters and a soldier beside Hasina to stage a press encounter on arrival."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "The reshared Facebook post did not carry the 'AI content' label seen on the earlier upload."
+      },
+      "emotional": {
+       "score": 2,
+       "label": "documented",
+       "note": "Timed to Hasina's announced return, which AFP says heightened tensions after at least 26 deaths in factional clashes since November."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Spread on Facebook after Hasina vowed to return; AFP noted the uploading page has posted other AI-generated videos."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Whether the video was meant to rally supporters, provoke opponents or gain engagement is not established."
+      }
+     },
+     "target_audience": {
+      "text": "Bangladeshi social media users, especially Awami League supporters and opponents following Hasina's planned return. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "AFP Fact Check was read via web fetch (curl returned HTTP 403). Broadcaster denials were read through AFP."
+     },
+     "mechanism": "AI-generated video depicting Sheikh Hasina speaking to reporters on arrival, carrying a SynthID watermark and contradicted by the broadcasters whose logos appear (documented by AFP).",
+     "summary": "An AI-generated video posted Dec. 21 and reshared Dec. 22 purported to show Sheikh Hasina talking to the press after returning to Bangladesh. She had not returned, and the broadcasters shown said they did not cover any arrival. The score applies to the video and posts.",
+     "counter_argument": "Hasina's aide had publicly announced a planned return, so viewers expecting news of it could be misled easily. The AI label, watermark and broadcaster denials show the clip was fabricated.",
+     "hindsight_note": "As of 12/28/2026, AFP reported no official reports of Hasina's return as of Dec. 27, and her party said she would attempt to enter on Dec. 28.",
+     "gaps": [
+      "AFP returned HTTP 403 to curl and was read via web fetch.",
+      "The Facebook videos were not opened directly."
+     ],
+     "sources": [
+      {
+       "outlet": "AFP Fact Check",
+       "type": "Wire / Fact-checker (International)",
+       "role": "in_window",
+       "title": "AI-generated video of Sheikh Hasina's arrival misleads online",
+       "url": "https://factcheck.afp.com/doc.afp.com.E3C93WT",
+       "published": "2026-12-27",
+       "link_check": {
+        "http": 403,
+        "checked": "2026-12-28",
+        "note": "Returned HTTP 403 to raw curl from the box; opened and read in full via web fetch on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-52-8",
+     "status": "scored",
+     "headline": "Lutnick's 'Wildly False' Climate Change Video",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+     "published": "2026-12-21",
+     "scored_claim": "Commerce Secretary Howard Lutnick's video posted to X on Dec. 21, 2026, claiming climate models were built on 'wildly false pretenses', that scientists 'took down their own models as no longer credible', and that the U.N.'s settled science is that there is no proof humans are changing the climate 'to any degree that is outside the ordinary realm of possibility'.",
+     "selection_reason": "A polished official video from a cabinet secretary arguing that mainstream climate science is bogus.",
+     "factors": {
+      "sourcing": {
+       "score": 1,
+       "label": "documented",
+       "note": "Lutnick cites unnamed scientists and a claimed 'reverse engineering' of U.N. models without documents; FactCheck.org notes the U.N. does not run climate models."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Scientists quoted by FactCheck.org rejected the claims; the IPCC says human activities 'have unequivocally caused global warming'. Global CO2 emissions fell about 5.4% in 2020, not the near-total stop Lutnick describes."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Opens by calling climate science a 'religion' and ends with the pandemic meme 'Nature is healing'."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "Omits that the change in scenarios concerned a very high emissions pathway no longer seen as plausible, not the basic science, and that emissions quickly rebounded after 2020."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Uses a montage of politicians and activists and a meme, but the tone is more argumentative than fearful."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Posted by a cabinet secretary on X; FactCheck.org notes it followed similar claims by Lutnick and Trump."
+      },
+      "incentive": {
+       "score": 2,
+       "label": "documented incentive; motive is inference",
+       "note": "Lutnick is a senior official in an administration that has disputed climate science, and FactCheck.org notes the video came days after lawmakers grilled him over the Nvidia chip issue; motive is inference."
+      }
+     },
+     "target_audience": {
+      "text": "Voters and social media users skeptical of climate science and supportive of the administration. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "High",
+      "reason": "FactCheck.org was opened (HTTP 200) and quotes the video and the scientists who disputed it."
+     },
+     "mechanism": "A cabinet secretary's produced video misrepresenting the retirement of a high-emissions scenario as proof that climate models and the science of human-caused warming are false (documented by FactCheck.org).",
+     "summary": "On Dec. 21 Commerce Secretary Howard Lutnick posted a video claiming climate models were built on 'wildly false pretenses' and that the U.N. finds no proof humans are changing the climate beyond ordinary bounds. FactCheck.org found the claims false. The score applies to Lutnick's video.",
+     "counter_argument": "Some high-emissions scenarios were indeed revised down as less plausible, which gives the video a kernel of truth. But that revision does not undermine the evidence of human-caused warming, which the video denies.",
+     "hindsight_note": "As of 12/28/2026, FactCheck.org (published 12/23, clarified 12/24) rated the video's claims false; no correction by Lutnick was found.",
+     "gaps": [
+      "The video on X was read through FactCheck.org.",
+      "The Commerce Department and NOAA did not reply to FactCheck.org."
+     ],
+     "sources": [
+      {
+       "outlet": "FactCheck.org",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Lutnick's 'Wildly False' Climate Change Video",
+       "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+       "published": "2026-12-23",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 11,
+     "score": 8
+    },
+    {
+     "id": "2026-52-9",
+     "status": "scored",
+     "headline": "Fact Check: FAKE Images Show Young Macron With Jeffrey Epstein And Bill Clinton -- Detectors Estimate They Are AI-Generated",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-images-of-young-macron-with-epstein-clinton-are-made-with-ai.html",
+     "published": "2026-12-22",
+     "scored_claim": "Two images posted on X by @BGatesIsaPyscho on Dec. 22, 2026, purportedly showing a young Emmanuel Macron with Jeffrey Epstein and then-President Bill Clinton in Cannes in 1993, one labelled '1993 CANNES'.",
+     "selection_reason": "AI-generated images tying France's president to Epstein and Clinton.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Four online detectors (FauxLens, AI or Not, Sightengine, InVID) estimated the images were likely AI-generated (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "Macron was 15 for most of 1993; Clinton's official travel logs show no 1993 trip to France, and Clinton's appearance in the image does not match 1993 photos (Lead Stories)."
+      },
+      "framing": {
+       "score": 1,
+       "label": "documented",
+       "note": "The post's caption, 'Well well well....', implies a revealing discovery without stating a specific claim."
+      },
+      "omission": {
+       "score": 2,
+       "label": "documented",
+       "note": "The images omit that Macron was a teenager in Amiens in 1993 and present a false date and place label."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "documented",
+       "note": "Association with Epstein is an outrage trigger, though the post itself is terse."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Posted on X; Lead Stories found no news reports of Clinton and Epstein in Cannes in 1993."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "The poster's motive is not established."
+      }
+     },
+     "target_audience": {
+      "text": "Social media users hostile to Macron or interested in Epstein associations. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "Lead Stories was opened (HTTP 200). Detector results and travel logs were read through Lead Stories; detector estimates are not proof on their own, but the age and travel-log evidence supports the conclusion."
+     },
+     "mechanism": "AI-generated images placing a teenage Macron with Epstein and Clinton, with a false '1993 CANNES' label (documented by Lead Stories).",
+     "summary": "Two images posted Dec. 22 purported to show a young Macron with Epstein and Clinton in Cannes in 1993. Detectors flagged them as AI-generated, and the timeline and Clinton's travel record contradict them. The score applies to the images and post.",
+     "counter_argument": "Clinton and Epstein did meet in 1993, at the White House, so an association is not invented wholesale. The images themselves are contradicted by Macron's age and Clinton's travel record.",
+     "hindsight_note": "As of 12/28/2026, Lead Stories had asked the Elysee for comment; no confirmation of the images was found.",
+     "gaps": [
+      "The X post, detector outputs and travel logs were read through Lead Stories."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: FAKE Images Show Young Macron With Jeffrey Epstein And Bill Clinton -- Detectors Estimate They Are AI-Generated",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-images-of-young-macron-with-epstein-clinton-are-made-with-ai.html",
+       "published": "2026-12-23",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    },
+    {
+     "id": "2026-52-10",
+     "status": "scored",
+     "headline": "Fact Check: FAKE Video Shows Dua Lipa Endorsing John McEntee For President -- Footage Is Doctored",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-dua-lipa-endorsing-john-mcentee-for-president-footage-is-doctored.html",
+     "published": "2026-12-21",
+     "scored_claim": "An X post by @cool_loser_ on Dec. 21, 2026, 'Dua Lipa is the latest celebrity to come out with a John McEntee endorsement', with a clip in which Lipa appears to say she would 'love to see someone like him as president'.",
+     "selection_reason": "A doctored 2022 podcast clip manufacturing a celebrity endorsement days after McEntee was floated as a 2028 candidate.",
+     "factors": {
+      "sourcing": {
+       "score": 2,
+       "label": "documented",
+       "note": "The clip is an altered version of the April 22, 2022 episode of Dua Lipa's podcast with Riz Ahmed (Lead Stories)."
+      },
+      "verifiability": {
+       "score": 2,
+       "label": "documented",
+       "note": "In the altered clip Ahmed speaks with an American or Canadian accent, while in the original he speaks with a British accent; McEntee was not discussed as a candidate until years later (Lead Stories)."
+      },
+      "framing": {
+       "score": 2,
+       "label": "documented",
+       "note": "Captioned as Lipa being 'the latest celebrity to come out with a John McEntee endorsement'."
+      },
+      "omission": {
+       "score": 1,
+       "label": "documented",
+       "note": "The post does not disclose that the footage is from 2022 or altered."
+      },
+      "emotional": {
+       "score": 1,
+       "label": "speculation",
+       "note": "A celebrity endorsement lends social appeal, but the clip is not strongly emotional."
+      },
+      "amplification": {
+       "score": 1,
+       "label": "documented",
+       "note": "Posted on X days after McEntee's Dec. 18 AmericaFest speech and AP's Dec. 21 report that he was considering a campaign."
+      },
+      "incentive": {
+       "score": 1,
+       "label": "speculation",
+       "note": "Whether the poster supported McEntee or sought engagement is unknown."
+      }
+     },
+     "target_audience": {
+      "text": "Young and online conservative audiences following 2028 Republican speculation. Inference.",
+      "basis": "inference"
+     },
+     "confidence": {
+      "level": "Medium",
+      "reason": "Lead Stories was opened (HTTP 200). The original 2022 clip was read through Lead Stories."
+     },
+     "mechanism": "Doctored audio over a 2022 podcast video, presented as a current celebrity endorsement (documented by Lead Stories).",
+     "summary": "A Dec. 21 X post used an altered clip from a 2022 podcast to claim Dua Lipa endorsed John McEntee for president. The score applies to the post and clip.",
+     "counter_argument": "The visuals needed little change, so the clip looks authentic at a glance. The accent change and the 2022 origin show it was altered.",
+     "hindsight_note": "As of 12/28/2026, Lead Stories had found no report that Lipa endorsed McEntee.",
+     "gaps": [
+      "The X post and original podcast clip were read through Lead Stories."
+     ],
+     "sources": [
+      {
+       "outlet": "Lead Stories",
+       "type": "Fact-checker (US)",
+       "role": "in_window",
+       "title": "Fact Check: FAKE Video Shows Dua Lipa Endorsing John McEntee For President -- Footage Is Doctored",
+       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-dua-lipa-endorsing-john-mcentee-for-president-footage-is-doctored.html",
+       "published": "2026-12-23",
+       "link_check": {
+        "http": 200,
+        "checked": "2026-12-28",
+        "note": "Opened (HTTP 200) with curl from the box on 2026-12-28."
+       }
+      }
+     ],
+     "factor_total": 10,
+     "score": 7
+    }
+   ],
+   "gaps": [
+    "Screening used the Wikipedia 'Portal:Current events' daily pages for 12/21-12/27/2026, the index and feeds of Lead Stories and Snopes, the FactCheck.org index and feed, and the AFP Fact Check index, plus opened pages from FactCheck.org, Lead Stories, Snopes, and Wayback Machine copies of two impostor articles and a WHOIS record. Stories without an openable, in-window source were not scored (see screened_not_scored).",
+    "Holiday-week thin coverage: Lead Stories' feed shows no new fact checks after 12/24, Snopes' feed shows no new fact checks after 12/25 (only collections on 12/26-12/27), FactCheck.org's feed shows nothing after 12/23, and PolitiFact's index (read via web fetch) lists nothing published after 12/17. Claims from 12/25-12/27 may therefore be under-screened; AFP Fact Check did publish items on 12/25 and 12/27.",
+    "AFP Fact Check and PolitiFact returned HTTP 403 to curl from the box, AP returned HTTP 403 and Reuters HTTP 401, so no AP or Reuters story was opened live; AFP articles were read via web fetch, and every non-200 is logged in link_check.",
+    "Most fact-checks examine posts on X, Facebook, Instagram, Threads or TikTok that were not opened live; they were read through the fact-checkers' text. The Wayback copy of the Ahram Online article returned HTTP 403 (Cloudflare challenge) and a Wayback copy of an X post returned HTTP 404. AI-detector results (SynthID, Hiya/InVid, Pangram and others) were reported as documented by the fact-checkers and not re-run.",
+    "Several fact-checks published during 12/21-12/27 checked claims dated before 12/21 or with no confirmed in-window origin date (see screened_not_scored).",
+    "Five further in-window, sourced items (the Hasina convoy clip, the ICE agent Feathers image, the Pope Leo walking video, the Jeffries $3 million audit claim and the AI statue-on-priest video) were left unscored because SKILL.md caps a run at about 10 scored items.",
+    "The week's scored sample leans toward fabrications already checked by fact-checkers (two impostor news sites, AI-generated or altered media, fabricated Trump posts, recycled footage), plus one cabinet secretary's video checked by FactCheck.org. Plain wire events from the Wikipedia pages were screened but not scored, because no claim in them was shown to be manipulated.",
+    "For the Newsmax impostor item, Lead Stories says the article appeared December 23, while the archived article's dateline reads Tuesday, 22 December 2026; the published date uses 12/22.",
+    "Hindsight notes cover only what was found by 12/28/2026; later outcomes were not researched."
+   ],
+   "screened_not_scored": [
+    {
+     "headline": "India convoy clip falsely linked to Bangladesh ex-PM's return home plans",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E3CE2G6",
+     "reason": "In-window (Facebook post Dec. 21) and sourced: footage of Modi's convoy in Delhi presented as Hasina's convoy heading to the border. Left unscored because the cap of about 10 scored items was reached. (link check 2026-12-28: HTTP 403)"
+    },
+    {
+     "headline": "Fact Check: Image of ICE Agent Gregory Feathers Is NOT Original and Unedited -- AI Used to Create or Alter Image",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-of-ice-agent-gregory-feathers-is-not-original-and-unedited-ai-used-to-create-or-alter-image.html",
+     "reason": "In-window (Threads post Dec. 21). The underlying identification was reported by The Texas Tribune in September; only the image was AI-altered. Left unscored because the cap was reached."
+    },
+    {
+     "headline": "Fact Check: NO Evidence Video Shows Pope Leo XIV Needing Help Walking Between Cars -- Detection Tools Estimate Clip Is AI-Generated",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-unverified-video-does-not-prove-pope-leo-needed-help-walking-from-one-car-to-another.html",
+     "reason": "In-window (X post Dec. 21), AI-detector estimates only. Left unscored because the cap was reached."
+    },
+    {
+     "headline": "Fact Check: Audit did NOT Find $3 Million Missing From Hakeem Jeffries' Office -- Comedian Repeated Claim From Satire Site",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-audit-did-not-find-3-million-missing-from-hakeem-jeffries-office-comedian-repeated-claim-from-satire-site.html",
+     "reason": "In-window (X post Dec. 22), recycled from a Jan. 8, 2026 satire post. Left unscored because the cap was reached."
+    },
+    {
+     "headline": "Fact Check: FAKE Video Shows Religious Statue Falling on Priest's Head During Church Service",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-religious-statue-falling-on-priests-head-during-church-service.html",
+     "reason": "In-window (X post Dec. 22), AI-generated viral clip with no political claim. Left unscored because the cap was reached."
+    },
+    {
+     "headline": "Fact Check: Image Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-is-not-real-photo-of-clint-eastwood-celebrating-96th-birthday.html",
+     "reason": "The image was first posted Sept. 1, 2026 and resurfaced after Eastwood's death on Dec. 22; claim origin is outside the window."
+    },
+    {
+     "headline": "Fact Check: FAKE Image of Former Manchester United Manager Alex Ferguson Accosting Club Co-Owner Jim Ratcliffe Was Made by AI",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-former-manchester-united-manager-alex-ferguson-accosting-club-co-owner-jim-ratcliffe-was-made-by-ai.html",
+     "reason": "X post dated Dec. 20, 2026 (week 51)."
+    },
+    {
+     "headline": "Fact Check: Video Does NOT Show Real Plane Passengers Arguing About The Overhead Compartment -- They Are Actors In A Skit",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-real-plane-passengers-arguing-about-the-overhead-compartment-they-are-actors-in-a-skit.html",
+     "reason": "X post dated Dec. 19, 2026 (week 51)."
+    },
+    {
+     "headline": "Fact Check: FAKE Evidence Does NOT Prove 'Ukrainian Mercenaries' Are Using NATO Weapons To Organize Illegal Safaris For VIP Customers In Africa",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-evidence-does-not-prove-ukrainian-mercenaries-are-using-nato-weapons-for-poaching-in-africa.html",
+     "reason": "Article metadata shows publication Dec. 20, 2026 (week 51)."
+    },
+    {
+     "headline": "Fact Check: FAKE Photo Shows Sergey Lavrov Taking A Selfie With Elon Musk Holding Up a V Sign -- Created With OpenAI Tools",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-photo-shows-sergey-lavrov-taking-a-selfie-with-elon-musk-holding-up-a-v-sign.html",
+     "reason": "X post dated Dec. 20, 2026 (week 51)."
+    },
+    {
+     "headline": "Fact Check: Minnesota Legislature's Original 2027 Breaks Announcement Omitted 'Easter'",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-minnesota-legislature-original-2027-breaks-announcement-omitted-easter.html",
+     "reason": "The letter was released Dec. 15 and revised Dec. 19, 2026 (week 51)."
+    },
+    {
+     "headline": "Fact Check: FAKE Video Claims Groypers Escorted Out Of AmFest Wore Brightly Colored Suits -- Outfits Were Altered",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-groypers-in-brightly-colored-suits-escorted-out-amfest-used-altered-suits.html",
+     "reason": "Posts dated Dec. 19-20, 2026 (week 51)."
+    },
+    {
+     "headline": "Fact Check: Video Does NOT Show Real Motorcycle Crash Into Goat -- Clip Is AI-Generated",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-motorcyclists-laughing-after-a-collision-with-goat.html",
+     "reason": "X post dated Dec. 20, 2026 (week 51)."
+    },
+    {
+     "headline": "Fact Check: FAKE Story Of Texas MAGA Pastor Who Got Arrested For Meth Possession After Making Predictions About Epstein Files, Iran, And Trump Winning Noble Peace Prize, Is Satirical",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-story-texas-maga-pastor-arrested-meth-epstein-files-iran-trump-nobel-peace-prize-satirical.html",
+     "reason": "X post dated Dec. 20, 2026 (week 51)."
+    },
+    {
+     "headline": "Accidental Mexican Christmas tree fire misrepresented as arson in Europe",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E3D76NQ",
+     "reason": "X post dated Dec. 19, 2026 (week 51). (link check 2026-12-28: HTTP 403)"
+    },
+    {
+     "headline": "Old video of Sheikh Hasina falsely linked to announced Bangladesh return",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E3AD963",
+     "reason": "Facebook reel dated Dec. 16, 2026 (week 51). (link check 2026-12-28: HTTP 403)"
+    },
+    {
+     "headline": "Manipulated video falsely claims US refused to sell F-35 jets to India",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E38F3NQ",
+     "reason": "X post dated Dec. 17, 2026 (week 51). (link check 2026-12-28: HTTP 403)"
+    },
+    {
+     "headline": "AI video fabricates CNN anchor's remarks about Trump and Modi",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
+     "reason": "X post dated Dec. 17, 2026 (week 51). (link check 2026-12-28: HTTP 403)"
+    },
+    {
+     "headline": "Manipulated Lavrov video claims Russia considers Pakistan's enemies as its own",
+     "outlet": "AFP Fact Check",
+     "url": "https://factcheck.afp.com/doc.afp.com.E2WF2CQ",
+     "reason": "Claim circulated in early December; AFP screenshot dated Dec. 16, 2026 (before week 52). (link check 2026-12-28: HTTP 403)"
+    },
+    {
+     "headline": "Trump Twists Shared Cost of American Military in South Korea",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
+     "reason": "Published Dec. 23, but Trump's remarks were made Dec. 18, 2026 (week 51)."
+    },
+    {
+     "headline": "In Touting Farm Bill, Jeffries Exaggerates How Many Were 'On the Verge of Losing' SNAP",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
+     "reason": "Published Dec. 21, but Jeffries's statements were made Dec. 10-17, 2026 (weeks 50-51)."
+    },
+    {
+     "headline": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+     "reason": "Rated True: the office was announced in April 2026 and mentioned again by Trump on Dec. 23; no manipulated claim."
+    },
+    {
+     "headline": "Posts claim Merck's rabies vaccine is killing dogs and cats. Here's the truth",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/merck-vaccine-dogs-and-cats/",
+     "reason": "Rumor began in November 2026 (outside window)."
+    },
+    {
+     "headline": "Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/canada-waitlist-deaths/",
+     "reason": "Rated Mixture; based on a Nov. 25 report, no in-window claim date given."
+    },
+    {
+     "headline": "Contextualizing claim California bill would give immigrants up to $2K monthly for rent",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/california-bill-immigrants-rent/",
+     "reason": "Rated Mixture; no in-window origin date given."
+    },
+    {
+     "headline": "Will TikTok allow AI training on user content? What terms of service say",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/",
+     "reason": "Rated True; no manipulated claim."
+    },
+    {
+     "headline": "Examining photo showing Pope John Paul II with Epstein, Ghislaine Maxwell",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/pope-john-paul-ii-epstein-maxwell/",
+     "reason": "Image found authentic; resurfaced around the Epstein votes in the prior week, no in-window origin date."
+    },
+    {
+     "headline": "Scathing obituary of woman named Dorothy Mae Whitaker is an AI fake",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/dorothy-mae-whitaker-obituary/",
+     "reason": "AI fake, but Snopes says it was unclear who first shared it; no confirmed in-window date."
+    },
+    {
+     "headline": "Did El-Sayed say opposing Shariah makes you white supremacist?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/el-sayed-shariah-white-supremacist/",
+     "reason": "Rumor example dated Dec. 6, 2026 (outside window)."
+    },
+    {
+     "headline": "Did Mel Gibson say removing 'Muslim culture' from America is 'survival,' not racism?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/mel-gibson-radical-islam-survival/",
+     "reason": "Incorrect attribution; no in-window origin date given."
+    },
+    {
+     "headline": "Pump the brakes on claim Buc-ee's CEO endorsed ICE, allowed it to 'entrap people' at gas stations",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/ice-bucees-ceo-gas-stations/",
+     "reason": "False rumor, but no specific in-window posting date given."
+    },
+    {
+     "headline": "Was 81-year-old grandma arrested for spiking eggnog at church choir rehearsal?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/grandma-arrested-spiking-eggnog/",
+     "reason": "Satire first posted Dec. 10, 2026 (week 50)."
+    },
+    {
+     "headline": "Did Chick-fil-A deliver food for employees of Texas ICE facility?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/chick-fil-a-texas-ice/",
+     "reason": "Rated True, event Dec. 18, 2026 (week 51)."
+    },
+    {
+     "headline": "Did Vance say America 'destroyed communism' in 1945?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/vance-quote-communism-1945/",
+     "reason": "Correct attribution, speech Dec. 19, 2026 (week 51)."
+    },
+    {
+     "headline": "Minnesota Legislature backtracks after omitting Easter from 2027 calendar",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/minnesota-easter-calendar/",
+     "reason": "Rated Outdated; events Dec. 15-19, 2026 (week 51)."
+    },
+    {
+     "headline": "Did FBI release Epstein flight log that includes Obama but not Trump? Here's the truth",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/epstein-flight-log-trump-obama-fbi/",
+     "reason": "Recycled fake list debunked since 2019; no in-window origin date."
+    },
+    {
+     "headline": "What to know about FDA-cleared trial injecting bleaching agent into cancer tumors",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/fda-approved-bleach-cancer-trial/",
+     "reason": "Rated True; no manipulated claim identified."
+    },
+    {
+     "headline": "Did PETA ask NORAD to stop showing reindeer on Santa tracker?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/peta-norad-reindeer-santa-tracker/",
+     "reason": "Rated True; PETA letter posted Dec. 15, 2026 (week 51)."
+    },
+    {
+     "headline": "Video doesn't show Trump pocketing cash meant for church tithe",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/video-trump-church-money/",
+     "reason": "Example post dated Dec. 18, 2026 (week 51)."
+    },
+    {
+     "headline": "Did 46 Minnesota Republicans vote against bill permanently banning guns for domestic abusers?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/minnesota-domestic-abuse-guns/",
+     "reason": "Rated Mixture; bill signed in May, no in-window origin date."
+    },
+    {
+     "headline": "No evidence Rep. Brandon Gill digitally lightened wife's skin in family Christmas photo",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/news/2026/12/24/brandon-gill-christmas-photo-wife/",
+     "reason": "Snopes left the claim unrated as impossible to definitively verify."
+    },
+    {
+     "headline": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/news/2026/12/23/whole-foods-gates-lab-grown-chicken/",
+     "reason": "Mixed rumor with no in-window origin date; not a clearly manipulated single claim."
+    },
+    {
+     "headline": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid erroneous information circulated about a rice distribution (Wikipedia current events, 12/25, citing Reuters)",
+     "outlet": "Reuters",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
+     "reason": "The 'erroneous information' was not traced to a source or described; not scored without sourced evidence."
+    },
+    {
+     "headline": "Former Israeli prime minister Benjamin Netanyahu confirms he ordered a new strike on Iran and accuses successors of cancelling it (Wikipedia current events, 12/22)",
+     "outlet": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+     "reason": "Political claim screened; no fact-check or primary source was opened to assess it."
+    },
+    {
+     "headline": "Serbian presidential frontrunner says blast cause unknown, too soon to blame Russia (Wikipedia current events, 12/27, citing Reuters)",
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/",
+     "reason": "Plain election news; Reuters returned HTTP 401 and no manipulated claim was documented. (link check 2026-12-28: HTTP 401)"
+    },
+    {
+     "headline": "Four oil tankers caught fire after hitting naval mines near the Strait of Hormuz, IRGC Navy says (Wikipedia current events, 12/23, citing Al Jazeera)",
+     "outlet": "Al Jazeera",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+     "reason": "Plain conflict event attributed to the IRGC; no manipulated claim was documented."
+    },
+    {
+     "headline": "Serbians vote to elect a president; Saicic wins with at least 85% (Wikipedia current events, 12/27, citing AP)",
+     "outlet": "AP",
+     "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d",
+     "reason": "Plain wire event; AP returned HTTP 403. (link check 2026-12-28: HTTP 403)"
+    },
+    {
+     "headline": "Trump announces China and U.S. agreed to extend trade truce for six months (Wikipedia current events, 12/23, citing AFP)",
+     "outlet": "AFP",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+     "reason": "Plain wire event; no manipulated claim was documented."
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "week": 53,
+   "week_start": "2026-12-28",
+   "week_end": "2027-01-03",
    "status": "in_progress",
    "psyops": [],
    "gaps": [
-    "Week in progress (12/21-12/27). It is scanned after it completes; not shown on the page."
+    "Week in progress (12/28-01/03). It is scanned after it completes; not shown on the page."
    ],
    "screened_not_scored": []
   }
